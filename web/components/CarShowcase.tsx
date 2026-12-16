@@ -35,7 +35,7 @@ export default function CarShowcase() {
       cam.position.set(0, 1.5, 7.4); cam.lookAt(0, 0.62, 0);
 
       scene.add(new T.DirectionalLight(0xffffff, 2.2).translateX(3).translateY(5).translateZ(3));
-      const red = new T.PointLight(0xe10a1f, 60, 14); red.position.set(-3.5, 1.4, -3.5); scene.add(red);
+      const red = new T.PointLight(0x00e5ff, 60, 14); red.position.set(-3.5, 1.4, -3.5); scene.add(red);
       const cool = new T.PointLight(0xaec6ff, 25, 14); cool.position.set(4, 1.2, 3.5); scene.add(cool);
 
       const car = new T.Group(); scene.add(car);
@@ -67,7 +67,7 @@ export default function CarShowcase() {
       shadow.rotation.x = -Math.PI / 2; shadow.rotation.z = Math.PI / 2; shadow.position.set(0, 0.005, 0.2); car.add(shadow);
       const fl = document.createElement("canvas"); fl.width = fl.height = 256;
       const fx = fl.getContext("2d")!; const fg = fx.createRadialGradient(128, 128, 0, 128, 128, 128);
-      fg.addColorStop(0, "rgba(120,14,24,.55)"); fg.addColorStop(0.45, "rgba(40,8,12,.5)"); fg.addColorStop(1, "rgba(10,10,10,0)");
+      fg.addColorStop(0, "rgba(0,150,175,.4)"); fg.addColorStop(0.45, "rgba(0,48,56,.45)"); fg.addColorStop(1, "rgba(10,10,10,0)");
       fx.fillStyle = fg; fx.fillRect(0, 0, 256, 256);
       const floor = new T.Mesh(new T.CircleGeometry(9, 64), new T.MeshBasicMaterial({ map: new T.CanvasTexture(fl), transparent: true, depthWrite: false }));
       floor.rotation.x = -Math.PI / 2; floor.position.y = -0.002; scene.add(floor);
