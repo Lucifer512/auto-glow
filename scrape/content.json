@@ -1,0 +1,4647 @@
+{
+ "business": {
+  "name": "Auto Glow Mobile Carwash & Detail",
+  "phone": "(346) 208-2790",
+  "tel": "+13462082790",
+  "email": "autoglowmobilewash@gmail.com",
+  "hours": "Open 7 days, 9 AM to 5 PM",
+  "rating": "4.8 stars from 25 Google reviews",
+  "domain": "https://www.autoglowmobilecarwashdetail.com/",
+  "prices": {
+   "Basic Wash": 125,
+   "Full Detail": 199
+  }
+ },
+ "pages": {
+  "about": {
+   "title": "About Auto Glow Mobile Carwash & Detail",
+   "desc": "Auto Glow Mobile Carwash &amp; Detail is a mobile car wash and detailing service in greater Houston, open 7 days, with its own water and power.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "About Auto Glow Mobile Carwash & Detail"
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "A detail shop on wheels"
+    },
+    {
+     "t": "p",
+     "x": "Auto Glow Mobile Carwash & Detail washes and details cars, SUVs and trucks where they're parked: in driveways, office lots and apartment parking across greater Houston. The van is fully equipped with its own water and power, so all a customer needs to do is book."
+    },
+    {
+     "t": "p",
+     "x": "The packages are kept simple on purpose: a Basic Wash and a Full Detail, each one price for any car, SUV or truck, plus paint correction and ceramic coating quoted from photos."
+    },
+    {
+     "t": "h2",
+     "x": "What customers can count on"
+    },
+    {
+     "t": "li",
+     "x": "Hand washing, no automatic car-wash brushes"
+    },
+    {
+     "t": "li",
+     "x": "Clear prices before any work starts"
+    },
+    {
+     "t": "li",
+     "x": "Open 7 days, 9 AM to 5 PM"
+    },
+    {
+     "t": "li",
+     "x": "One phone number for calls and texts: (346) 208-2790"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "book": {
+   "title": "Book Mobile Car Detailing Online | Auto Glow",
+   "desc": "Book a mobile car wash or full detail online. Pick a time, and Auto Glow comes to your home or work across greater Houston. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Book Your Mobile Detail"
+    },
+    {
+     "t": "p",
+     "x": "Text us the car, the area and a time. We'll confirm by text."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "How booking works: text the details below. Your time is confirmed once we reply, usually by text. Rather talk? Call (346) 208-2790."
+    },
+    {
+     "t": "p",
+     "x": "Send these in one text:"
+    },
+    {
+     "t": "li",
+     "x": "Package (Basic Wash or Full Detail)"
+    },
+    {
+     "t": "li",
+     "x": "Year, make and model"
+    },
+    {
+     "t": "li",
+     "x": "City or ZIP"
+    },
+    {
+     "t": "li",
+     "x": "Preferred day and time"
+    },
+    {
+     "t": "p",
+     "x": "Your text goes straight from your phone to ours. This website doesn't collect or store anything you type."
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston. See areas served."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "ceramic-coating": {
+   "title": "Mobile Ceramic Coating Houston | Auto Glow",
+   "desc": "Mobile ceramic coating in greater Houston: paint prep and long-lasting protection, applied at your home. Quote by photo. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Ceramic Coating Done at Your Home"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting paint protection applied in your driveway, with the prep done right."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "What ceramic coating does"
+    },
+    {
+     "t": "p",
+     "x": "A ceramic coating is a liquid protection layer that bonds to the paint. Once cured, it makes water bead and roll off, keeps dirt from sticking as easily, and adds gloss. It makes regular washes faster and helps the paint hold up to Houston sun, pollen and bugs."
+    },
+    {
+     "t": "h2",
+     "x": "Prep comes first"
+    },
+    {
+     "t": "p",
+     "x": "The coating seals in whatever is under it, so the paint is cleaned and decontaminated first, and polished where it needs it. That's why many coatings start with paint correction."
+    },
+    {
+     "t": "h2",
+     "x": "Price"
+    },
+    {
+     "t": "p",
+     "x": "Quoted from photos, because prep depends on the paint. Text a few photos or send a booking request and mention ceramic coating."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "Is ceramic coating worth it in Texas?"
+    },
+    {
+     "t": "p",
+     "x": "For a car you plan to keep, it helps: water and dirt bead off, washing is easier, and the paint has an extra layer against sun and contaminants. It isn't a replacement for washing."
+    },
+    {
+     "t": "summary",
+     "x": "How much does ceramic coating cost?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the car and the prep the paint needs, so it's quoted from photos. Text a few photos to (346) 208-2790."
+    },
+    {
+     "t": "summary",
+     "x": "Does the paint need prep first?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The coating locks in whatever is under it, so the paint is washed, decontaminated and often polished first. See paint correction."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "contact": {
+   "title": "Contact Auto Glow | Call or Text (346) 208-2790",
+   "desc": "Call or text Auto Glow at (346) 208-2790, or send a quick quote request. Mobile car washing and detailing across greater Houston, 7 days a week.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Get a Quick Quote"
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Fastest: call or text"
+    },
+    {
+     "t": "p",
+     "x": "(346) 208-2790 · Open 7 days, 9 AM to 5 PM · autoglowmobilewash@gmail.com"
+    },
+    {
+     "t": "h2",
+     "x": "Get a quick quote"
+    },
+    {
+     "t": "p",
+     "x": "Send these in one text:"
+    },
+    {
+     "t": "li",
+     "x": "Year, make and model"
+    },
+    {
+     "t": "li",
+     "x": "City or ZIP"
+    },
+    {
+     "t": "li",
+     "x": "What it needs (a photo helps)"
+    },
+    {
+     "t": "p",
+     "x": "Your text goes straight from your phone to ours. This website doesn't collect or store anything you type."
+    },
+    {
+     "t": "h2",
+     "x": "Service area"
+    },
+    {
+     "t": "p",
+     "x": "Greater Houston. See every area we cover."
+    },
+    {
+     "t": "h2",
+     "x": "Where we work"
+    },
+    {
+     "t": "p",
+     "x": "Auto Glow is mobile and comes to you across greater Houston. There is no shop to visit. See every area we cover."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "cypress-tx": {
+   "title": "Mobile Car Detailing in Cypress, TX | Auto Glow",
+   "desc": "Mobile car detailing in Cypress, Bridgeland, Towne Lake, Fairfield and Copperfield. Hand washes and full details at your home. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Cypress, TX"
+    },
+    {
+     "t": "p",
+     "x": "Grand Parkway and US-290 miles, washed off in your Cypress driveway."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Cypress families cover a lot of road, from Bridgeland and Towne Lake out to the Grand Parkway and in on US-290. Auto Glow comes to your driveway in Cypress, Bridgeland, Towne Lake, Fairfield or Copperfield, and washes or details the car without a trip to a shop."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Cypress"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Pollen, lovebugs and long drives"
+    },
+    {
+     "t": "p",
+     "x": "Wooded lots and open fields mean heavy pollen in spring, and lovebug season leaves the front end spotted after a single drive on the Grand Parkway. Left in the sun, both can mark the paint. The Basic Wash starts with the front end and mirrors, then hand washes and seals the paint so the next round comes off easier. When the inside needs a reset, the Full Detail shampoos the seats, carpet, mats and trunk."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Cypress"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Cypress neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Cypress, including Bridgeland, Towne Lake, Fairfield, Coles Crossing, Cypress Creek Lakes, Copperfield. ZIP codes 77429, 77433 and 77095. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "HOA-friendly"
+    },
+    {
+     "t": "p",
+     "x": "Many Cypress communities have HOA rules about driveway work. Mention them when you book and the setup will follow them."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Cypress customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you get lovebugs off my car?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The Basic Wash cleans the front end and mirrors first. Spots left for weeks may need paint correction."
+    },
+    {
+     "t": "summary",
+     "x": "Do you serve Bridgeland and Towne Lake?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, along with Fairfield, Coles Crossing and Copperfield."
+    },
+    {
+     "t": "summary",
+     "x": "Do I need to provide water?"
+    },
+    {
+     "t": "p",
+     "x": "No. The van brings its own water and power."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in Cypress?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Jersey Village · Katy · Spring Branch · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "engine-bay-cleaning": {
+   "title": "Engine Bay Cleaning at Your Home, Houston | Auto Glow",
+   "desc": "Mobile engine bay cleaning service at your home or office in greater Houston: dirt and grime cleaned out of the engine bay. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Engine Bay Cleaning"
+    },
+    {
+     "t": "p",
+     "x": "Dirt and grime cleaned out from under the hood, at your home or office."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "A clean engine bay"
+    },
+    {
+     "t": "p",
+     "x": "Engine bay cleaning removes the dirt, dust and grime that build up under the hood. It's a common add-on before selling a car or after a dusty season, and it's done where the car is parked."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "h3",
+     "x": "Engine bay"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Price"
+    },
+    {
+     "t": "p",
+     "x": "Ask for a price: call or text (346) 208-2790."
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "Why clean the engine bay?"
+    },
+    {
+     "t": "p",
+     "x": "A clean engine bay looks better when you sell or trade in a car, and it makes leaks and worn parts easier to spot."
+    },
+    {
+     "t": "summary",
+     "x": "How much is engine bay cleaning?"
+    },
+    {
+     "t": "p",
+     "x": "Ask for a price by call or text at (346) 208-2790."
+    },
+    {
+     "t": "summary",
+     "x": "Can it be added to a Full Detail?"
+    },
+    {
+     "t": "p",
+     "x": "Ask when you book and it can be added to the same visit."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "faq": {
+   "title": "Mobile Car Detailing FAQ: Cost, Water, Areas | Auto Glow",
+   "desc": "Answers about mobile car detailing in Houston: prices, water and power, areas served, hours and booking. Call or text (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Detailing Questions, Answered"
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Mobile detailing questions"
+    },
+    {
+     "t": "summary",
+     "x": "How much does a mobile car detail cost?"
+    },
+    {
+     "t": "p",
+     "x": "The Basic Wash is $125 and the Full Detail is $199, the same for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from photos."
+    },
+    {
+     "t": "summary",
+     "x": "Do mobile detailers bring their own water and power?"
+    },
+    {
+     "t": "p",
+     "x": "Auto Glow does. The van is fully equipped, so no hose or outlet is needed."
+    },
+    {
+     "t": "summary",
+     "x": "Where do you work?"
+    },
+    {
+     "t": "p",
+     "x": "Across greater Houston, from The Woodlands and Magnolia down to League City and Pearland, and from Katy and Rosenberg east to Baytown. See all areas."
+    },
+    {
+     "t": "summary",
+     "x": "Can you come to my workplace?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We come to homes and workplaces. Share the address and where the car is parked when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail my car at an apartment complex?"
+    },
+    {
+     "t": "p",
+     "x": "Often, yes. Some properties don't allow washing in the lot, so tell us the complex when you book and check its rules."
+    },
+    {
+     "t": "summary",
+     "x": "What's the difference between a car wash and a detail?"
+    },
+    {
+     "t": "p",
+     "x": "A wash cleans the outside and tidies the inside. A detail goes deeper: shampoo and steam inside, wax outside. See the Full Detail."
+    },
+    {
+     "t": "summary",
+     "x": "What are your hours?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM."
+    },
+    {
+     "t": "summary",
+     "x": "How do I book?"
+    },
+    {
+     "t": "p",
+     "x": "Call or text (346) 208-2790, or send a booking request online. Your time is confirmed once we accept it."
+    },
+    {
+     "t": "summary",
+     "x": "Is the price higher for SUVs and trucks?"
+    },
+    {
+     "t": "p",
+     "x": "No. Each package is one price for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "How do I get a quote for paint correction or ceramic coating?"
+    },
+    {
+     "t": "p",
+     "x": "Text 2 or 3 daylight photos of the paint to (346) 208-2790."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "full-detail": {
+   "title": "Full Car Detail, Interior & Exterior, Houston | Auto Glow",
+   "desc": "Full interior and exterior car detail at your home in greater Houston: shampoo, steam clean, snow foam hand wash and wax. $199 for any size. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Full Interior and Exterior Car Detail at Your Door"
+    },
+    {
+     "t": "p",
+     "x": "A complete interior and exterior detail, done in your driveway or office lot."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "What the Full Detail includes"
+    },
+    {
+     "t": "h3",
+     "x": "Interior"
+    },
+    {
+     "t": "li",
+     "x": "Full interior deep clean"
+    },
+    {
+     "t": "li",
+     "x": "Shampoo of seats, carpet, floor mats and trunk"
+    },
+    {
+     "t": "li",
+     "x": "Steam clean of seats, cup holders, vents, buttons, door panels and tight spaces"
+    },
+    {
+     "t": "li",
+     "x": "UV protectant with a subtle shine on plastic trim"
+    },
+    {
+     "t": "h3",
+     "x": "Exterior"
+    },
+    {
+     "t": "li",
+     "x": "Snow foam pre-wash and hand wash"
+    },
+    {
+     "t": "li",
+     "x": "Body wax for shine and a protective layer on the clear coat"
+    },
+    {
+     "t": "h2",
+     "x": "Price"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Book a full detail."
+    },
+    {
+     "t": "h2",
+     "x": "Who it's for"
+    },
+    {
+     "t": "p",
+     "x": "A full car detail is the reset button: after a road trip, a season of school runs, before selling or trading in, or simply when the car has gotten away from you. If only the outside needs attention, the Basic Wash may be all you need. For swirl marks and dull paint, see paint correction."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "h3",
+     "x": "Seat shampoo"
+    },
+    {
+     "t": "h3",
+     "x": "Trunk carpet"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "What's the difference between the Full Detail and the Basic Wash?"
+    },
+    {
+     "t": "p",
+     "x": "The Basic Wash ($125) is an exterior hand wash with sealant and a light interior clean. The Full Detail ($199) adds a deep interior clean with shampoo and steam, and a body wax."
+    },
+    {
+     "t": "summary",
+     "x": "Is the price different for an SUV or truck?"
+    },
+    {
+     "t": "p",
+     "x": "No. The Full Detail is $199 for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "Is it a good idea before selling a car?"
+    },
+    {
+     "t": "p",
+     "x": "A clean car simply shows better to a buyer or at trade-in. A full detail takes care of both the inside and the outside in one visit."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "garden-oaks-oak-forest-tx": {
+   "title": "Mobile Car Detailing Garden Oaks & Oak Forest | Auto Glow",
+   "desc": "Mobile car detailing and hand washes in Garden Oaks, Oak Forest, Shepherd Park Plaza and Candlelight Plaza, at your home. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Garden Oaks and Oak Forest"
+    },
+    {
+     "t": "p",
+     "x": "Hand washes and full details in your Garden Oaks or Oak Forest driveway, under the big oaks or out front."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Garden Oaks and Oak Forest have the deep lots, long driveways and old trees that make a mobile detail easy to set up. Auto Glow pulls up at your home in Oak Forest, Garden Oaks, Shepherd Park Plaza or Candlelight Plaza, washes and details the car where it's parked, and leaves you with the rest of your day."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Garden Oaks & Oak Forest"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Cars parked under the oaks"
+    },
+    {
+     "t": "p",
+     "x": "The trees that make these streets so green are also what the cars here fight every week. Oak pollen in spring, sap and leaf drip in summer and bird droppings on a hot afternoon all sit on the paint, and left long enough they can mark the clear coat. A regular Basic Wash takes them off by hand before they do, and the polymer sealant helps the next round wash off easier. When the inside needs more than a tidy, the Full Detail shampoos the seats, carpet and mats and steam cleans the vents and cup holders."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Garden Oaks & Oak Forest"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Garden Oaks & Oak Forest neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Garden Oaks & Oak Forest, including Garden Oaks, Oak Forest, Shepherd Park Plaza, Candlelight Plaza, Langwood, Lazybrook, Timbergrove. ZIP codes 77018 and 77092. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "Driveway or street, both work"
+    },
+    {
+     "t": "p",
+     "x": "Most homes here have room in the driveway. If the car lives on the street, tell us when you book so the van can park close by. The setup is planned around the drainage ditches and mailboxes so the yard stays as it was."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Garden Oaks & Oak Forest customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you get tree sap and pollen off my car?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The hand wash takes off fresh pollen, sap drip and bird droppings. Older, baked-on spots may need paint correction, which is quoted from photos."
+    },
+    {
+     "t": "summary",
+     "x": "Do you come to Shepherd Park Plaza and Candlelight Plaza?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, along with the rest of Garden Oaks and Oak Forest. Text your address if you're not sure."
+    },
+    {
+     "t": "summary",
+     "x": "Do I need to leave out a hose or an outlet?"
+    },
+    {
+     "t": "p",
+     "x": "No. The van brings its own water and power."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in Oak Forest?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Houston Heights · Spring Branch · Jersey Village · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "headlight-restoration": {
+   "title": "Headlight Restoration at Your Home, Houston | Auto Glow",
+   "desc": "Mobile headlight restoration and headlight polish for cloudy or yellowed lenses, at your home or office in greater Houston. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Headlight Restoration"
+    },
+    {
+     "t": "p",
+     "x": "Cloudy or yellowed lenses cleaned and polished at your home or office."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Clear headlights again"
+    },
+    {
+     "t": "p",
+     "x": "Headlight restoration cleans and polishes cloudy or yellowed headlight lenses so they look clearer. Houston sun is hard on plastic lenses, and dull headlights make an otherwise clean car look older. The work is done where the car is parked, at home or at work."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Price"
+    },
+    {
+     "t": "p",
+     "x": "Ask for a price: call or text a photo of the headlights."
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "Why do headlights turn yellow?"
+    },
+    {
+     "t": "p",
+     "x": "Sun and heat break down the clear outer layer of the plastic lens over time, which leaves it cloudy or yellow."
+    },
+    {
+     "t": "summary",
+     "x": "How much is headlight restoration?"
+    },
+    {
+     "t": "p",
+     "x": "Ask for a price by call or text at (346) 208-2790. A photo of the headlights helps."
+    },
+    {
+     "t": "summary",
+     "x": "Can you do it during a wash?"
+    },
+    {
+     "t": "p",
+     "x": "Ask when you book and it can be added to the same visit."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "heights-tx": {
+   "title": "Mobile Car Detailing in the Houston Heights | Auto Glow",
+   "desc": "Mobile car detailing in the Heights, Woodland Heights, Norhill and Shady Acres. Hand washes and full details at your home or curb. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in the Houston Heights"
+    },
+    {
+     "t": "p",
+     "x": "Bungalow driveways, townhome drives and curbside parking: the detail comes to wherever the car sits."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "In the Heights the car might be in a bungalow driveway off a side street, in a townhome's shared drive, or at the curb near 19th Street. Auto Glow works with all three. The van parks near the car, sets up with its own water and power, and washes or details it right there, across the Houston Heights, Woodland Heights, Norhill, Sunset Heights and Shady Acres."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Houston Heights"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Detailing where parking is tight"
+    },
+    {
+     "t": "p",
+     "x": "Heights streets are narrow and parking is shared, so a good setup matters as much as the wash. When you book, tell us where the car is parked: driveway, shared townhome drive or street. The van fits the space, keeps the walk and the neighbors' cars clear, and packs up clean. Interiors take a lot here too, from coffee runs to dog trips to the trail, and the Full Detail resets seats, carpet and mats with shampoo and steam. For a quick weekly clean, the Basic Wash covers the outside and a light inside."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Houston Heights"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Houston Heights neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Houston Heights, including Houston Heights, Woodland Heights, Norhill, Sunset Heights, Shady Acres, Brooke Smith. ZIP codes 77008 and 77009. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "Townhomes and shared drives"
+    },
+    {
+     "t": "p",
+     "x": "If your townhome community has rules about washing in the drive or guest parking, mention them when you book and the setup will follow them."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Houston Heights customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail a car parked on the street?"
+    },
+    {
+     "t": "p",
+     "x": "Usually, yes, if there's room for the van to park close by. Tell us the street when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Do you work in townhome communities with shared drives?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Let us know the community's rules and where the car is parked."
+    },
+    {
+     "t": "summary",
+     "x": "Can you get dog hair out of the seats?"
+    },
+    {
+     "t": "p",
+     "x": "The Full Detail includes a deep interior clean with vacuum, shampoo and steam. Tell us about heavy pet hair when you book."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in the Heights?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Garden Oaks & Oak Forest · Rice Military · River Oaks & Upper Kirby · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "home": {
+   "title": "Mobile Car Detailing Houston TX | Auto Glow",
+   "desc": "Mobile car detailing and hand washes at your home or office in Houston, Katy, Sugar Land, Richmond and Rosenberg. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Houston That Comes to You"
+    },
+    {
+     "t": "p",
+     "x": "Hand washes and full details at your home or office, anywhere in greater Houston. The van brings its own water and power."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "WHY HOUSTON DRIVERS CHOOSE AUTO GLOW"
+    },
+    {
+     "t": "p",
+     "x": "At Auto Glow, we believe professional car care should be as convenient as it is exceptional. We bring our fully equipped mobile detailing service directly to your home or office, eliminating the need for drop-offs or unnecessary waiting. With professional-grade products, attention to detail, and a commitment to quality workmanship, we make it easier to keep your vehicle looking its best. From routine hand washes and complete interior and exterior detailing to professional paint correction and ceramic coatings, Auto Glow delivers a higher standard of vehicle care throughout Greater Houston."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "How a mobile detail works"
+    },
+    {
+     "t": "li",
+     "x": "Book. Call, text or send a booking request with your car and ZIP."
+    },
+    {
+     "t": "li",
+     "x": "We confirm. We confirm a time that works for you, at home or at work."
+    },
+    {
+     "t": "li",
+     "x": "We arrive equipped. The van brings its own water and power, so no hookups are needed."
+    },
+    {
+     "t": "li",
+     "x": "Done. You come back to a clean car."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "h3",
+     "x": "Seat shampoo"
+    },
+    {
+     "t": "h3",
+     "x": "Engine bay"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Questions Houston customers ask"
+    },
+    {
+     "t": "summary",
+     "x": "How much does mobile car detailing cost in Houston?"
+    },
+    {
+     "t": "p",
+     "x": "The Basic Wash is $125 and the Full Detail is $199. It's one price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos. See pricing."
+    },
+    {
+     "t": "summary",
+     "x": "Do you need water or power at my place?"
+    },
+    {
+     "t": "p",
+     "x": "No. The van comes fully equipped with its own water and power, so no hookups are needed."
+    },
+    {
+     "t": "summary",
+     "x": "Can you clean my car at work?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We come to homes and workplaces. Tell us the address and where the car is parked when you book, and let us know if the property has rules about washing."
+    },
+    {
+     "t": "summary",
+     "x": "What days are you open?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM."
+    },
+    {
+     "t": "summary",
+     "x": "How do I book?"
+    },
+    {
+     "t": "p",
+     "x": "Call or text (346) 208-2790, or send a booking request online. Your time is confirmed once we accept it."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": [
+    {
+     "src": "img/prewash-foam-sports-car.jpg",
+     "alt": ""
+    },
+    {
+     "src": "img/tire-before-sm.jpg",
+     "alt": "Wheel and tire before cleaning, covered in brake dust"
+    },
+    {
+     "src": "img/tire-cleaned-sm.jpg",
+     "alt": "Same wheel and tire after cleaning and tire shine"
+    },
+    {
+     "src": "img/interior-seat-before-sm.jpg",
+     "alt": "Stained seat before interior detailing"
+    },
+    {
+     "src": "img/interior-seat-after-sm.jpg",
+     "alt": "Same seat after shampoo and steam cleaning"
+    },
+    {
+     "src": "img/hood-before-sm.jpg",
+     "alt": "Dusty engine bay before cleaning"
+    },
+    {
+     "src": "img/hood-after-sm.jpg",
+     "alt": "Same engine bay after cleaning and dressing"
+    },
+    {
+     "src": "img/washed-sport-car-6-sm.jpg",
+     "alt": "Green Lamborghini after a mobile wash and detail"
+    },
+    {
+     "src": "img/washed-sport-car-teal-sm.jpg",
+     "alt": "Teal McLaren with a fresh gloss after detailing"
+    },
+    {
+     "src": "img/washed-gwagon-sm.jpg",
+     "alt": "Light blue Mercedes G-Class after a detail"
+    },
+    {
+     "src": "img/luxury-sedan-sm.jpg",
+     "alt": "Black Rolls-Royce after a mobile detail"
+    },
+    {
+     "src": "img/washed-truck-2-sm.jpg",
+     "alt": "Black Ford Raptor truck after a hand wash"
+    },
+    {
+     "src": "img/washed-sedan-6-sm.jpg",
+     "alt": "Purple Nissan GT-R after a full detail"
+    }
+   ]
+  },
+  "interior-detailing": {
+   "title": "Interior Car Detailing at Your Home, Houston | Auto Glow",
+   "desc": "Mobile interior car detailing in greater Houston: seats, carpet and mats shampooed, vents and buttons steam cleaned, UV protectant. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Interior Car Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Shampoo, steam and protection for every surface inside your car, done at your door."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "What the interior detail covers"
+    },
+    {
+     "t": "li",
+     "x": "Full interior deep clean"
+    },
+    {
+     "t": "li",
+     "x": "Shampoo of seats, carpet, floor mats and trunk"
+    },
+    {
+     "t": "li",
+     "x": "Steam clean of seats, cup holders, air vents, buttons, door panels and tight spaces"
+    },
+    {
+     "t": "li",
+     "x": "UV protectant with a subtle shine on plastic trim, to help against Texas sun"
+    },
+    {
+     "t": "p",
+     "x": "The interior detail comes as part of the Full Detail ($199), so the outside gets a snow foam hand wash and wax on the same visit."
+    },
+    {
+     "t": "h2",
+     "x": "Who books an interior detail"
+    },
+    {
+     "t": "p",
+     "x": "Families after a season of school runs and sports, commuters whose seats have taken years of coffee and lunches, rideshare drivers, and anyone getting a car ready to sell. Steam reaches the vents, seams and buttons that a vacuum and a wipe can't."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "h3",
+     "x": "Seat shampoo"
+    },
+    {
+     "t": "h3",
+     "x": "Trunk carpet"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "How much is an interior detail?"
+    },
+    {
+     "t": "p",
+     "x": "The deep interior clean is part of the Full Detail at $199, which also includes an exterior hand wash and wax."
+    },
+    {
+     "t": "summary",
+     "x": "Do you shampoo the seats and carpet?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Seats, carpet, floor mats and the trunk are shampooed, and the tight spots are steam cleaned."
+    },
+    {
+     "t": "summary",
+     "x": "Can you clean my car's interior at my office?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We come to workplaces too. Tell us where the car is parked when you book."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "jersey-village-tx": {
+   "title": "Mobile Car Detailing in Jersey Village, TX | Auto Glow",
+   "desc": "Mobile car detailing in Jersey Village, Fairbanks and Willowbrook: hand washes and full details at home or at work off US-290. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Jersey Village and Fairbanks"
+    },
+    {
+     "t": "p",
+     "x": "Commuter cars off US-290 and Beltway 8, cleaned at home on the weekend or at work during the week."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Jersey Village, Fairbanks and Willowbrook sit right on US-290 and Beltway 8, and a lot of cars here put in long highway miles. Auto Glow comes to your driveway on the weekend, or to your workplace lot during the week, and washes or details the car where it's parked."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Jersey Village"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Highway miles, bugs and road film"
+    },
+    {
+     "t": "p",
+     "x": "Highway driving leaves bugs on the front end and mirrors, brake dust on the wheels and a grey road film on the paint. The Basic Wash starts with the front end and mirrors, brushes the rims and tires, pressure washes the wheel wells and finishes with a hand wash and sealant. Commuter interiors get a reset in the Full Detail, with shampoo, steam and a UV protectant on the dash against the afternoon sun."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Jersey Village"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Jersey Village neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Jersey Village, including Jersey Village, Fairbanks, Willowbrook, Jersey Meadow, Carverdale. ZIP codes 77040, 77041 and 77064. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Jersey Village customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you wash my car at work during the day?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if the property allows it. Share the address and where you park when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Can you get lovebugs off the front of my car?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The Basic Wash cleans the front end and mirrors first. Spots that have sat for weeks may need paint correction."
+    },
+    {
+     "t": "summary",
+     "x": "Do you serve the City of Jersey Village?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, along with Fairbanks and Willowbrook."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in Jersey Village?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Garden Oaks & Oak Forest · Spring Branch · Cypress · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "katy-tx": {
+   "title": "Mobile Car Detailing in Katy, TX | Auto Glow",
+   "desc": "Mobile car detailing in Katy and Cinco Ranch. Family SUV and minivan interiors, hand washes and full details at your home. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Katy, TX"
+    },
+    {
+     "t": "p",
+     "x": "School runs, practice and the I-10 commute: the family SUV gets reset in your driveway."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Between school drop-off, practice in Cinco Ranch and the drive in on I-10, Katy family cars take a beating. Auto Glow comes to your driveway and handles the crumbs, the juice-box spills and the sports-field mud, so the SUV feels new again by the time everyone is home."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Katy"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Family SUV and minivan interiors"
+    },
+    {
+     "t": "p",
+     "x": "Third-row seats, car seat spots and floor mats are where the mess lives. The Full Detail shampoos the seats, carpet, mats and trunk, steam cleans the cup holders, vents and buttons, and protects the trim against the Katy heat. It's one price for any size, so a three-row SUV costs the same as a sedan. See what's included."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Katy"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Katy neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Katy, including Cinco Ranch, Grand Lakes, Seven Meadows, Kelliwood, Cane Island, Elyson, Firethorne, Old Katy. ZIP codes 77449, 77450, 77493 and 77494. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "Cinco Ranch"
+    },
+    {
+     "t": "p",
+     "x": "Cinco Ranch has its own HOA rules and busy households off the Grand Parkway and Mason Road. The van works in the driveway and leaves it tidy. Mention any HOA rule when you book."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Katy customers"
+    },
+    {
+     "t": "summary",
+     "x": "Is a three-row SUV or minivan more expensive?"
+    },
+    {
+     "t": "p",
+     "x": "No. Each package is one price for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "Can you get food and drink stains out of cloth seats?"
+    },
+    {
+     "t": "p",
+     "x": "The Full Detail shampoos the seats, carpet and mats and steam cleans the tight spots, which takes care of everyday spills and grime."
+    },
+    {
+     "t": "summary",
+     "x": "Do you serve Cinco Ranch?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, along with the rest of Katy."
+    },
+    {
+     "t": "summary",
+     "x": "Can I book on a weekend?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We're open 7 days, 9 AM to 5 PM."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Richmond · Sugar Land · Rosenberg · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "memorial-villages-tx": {
+   "title": "Mobile Car Detailing in the Memorial Villages | Auto Glow",
+   "desc": "Mobile car detailing at home in Hunters Creek, Piney Point, Bunker Hill, Hedwig, Hilshire and Spring Valley Village. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in the Memorial Villages"
+    },
+    {
+     "t": "p",
+     "x": "Hand washes, full details and paint care at your home in the villages, on your schedule."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Hunters Creek, Piney Point, Bunker Hill, Hedwig, Hilshire and Spring Valley Village each have their own streets and their own rules, and most homes have a long, private drive. Auto Glow brings the wash and detail to that drive, so the car is cared for at home while you're at work, on a call or out for the day."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Memorial Villages"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Paint care for cars you keep"
+    },
+    {
+     "t": "p",
+     "x": "Cars here tend to be kept for years and driven every day, which is exactly when paint care pays off. A regular hand wash with polymer sealant keeps sun, sprinkler water and tree drip from building up. When the finish has picked up swirl marks or dullness, paint correction polishes it back, and ceramic coating adds a long-lasting layer on top. Both are quoted from a few daylight photos. Inside, the Full Detail cleans leather and cloth, steam cleans vents and buttons and protects the trim against the heat."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Memorial Villages"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Memorial Villages neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Memorial Villages, including Hunters Creek Village, Piney Point Village, Bunker Hill Village, Hedwig Village, Hilshire Village, Spring Valley Village, Memorial. ZIP codes 77024 and 77055. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "Gates and scheduling"
+    },
+    {
+     "t": "p",
+     "x": "If the property has a gate or the car is in a garage, share access details when you book. Each village has its own rules about work at the curb, so the setup is planned for the drive or garage apron."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Memorial Villages customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail the car while I'm not home?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, as long as the van can reach the car. Share gate or access details when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Do you do paint correction and ceramic coating at home?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Both are quoted from 2 or 3 daylight photos of the paint. Text them to (346) 208-2790."
+    },
+    {
+     "t": "summary",
+     "x": "Can you clean leather seats?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The Full Detail includes a deep interior clean and steam cleaning, and the trim gets a UV protectant."
+    },
+    {
+     "t": "summary",
+     "x": "Which villages do you cover?"
+    },
+    {
+     "t": "p",
+     "x": "Hunters Creek, Piney Point, Bunker Hill, Hedwig, Hilshire and Spring Valley Village, plus the rest of Memorial."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Spring Branch · Rice Military · River Oaks & Upper Kirby · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "mobile-car-detailing": {
+   "title": "Mobile Car Detailing That Comes to You | Auto Glow",
+   "desc": "Mobile car detailing at your home or office across greater Houston. Hand washes, full details, paint correction and ceramic coating. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing at Your Home or Office"
+    },
+    {
+     "t": "p",
+     "x": "Every service comes to your driveway or office lot, with its own water and power."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Detailing without the drive"
+    },
+    {
+     "t": "p",
+     "x": "Mobile car detailing means the detail shop comes to you. Auto Glow parks next to your car at home, at work or in your apartment lot, sets up with its own water and power, and does the work right there. You don't sit in a waiting room, arrange a ride or lose a Saturday morning."
+    },
+    {
+     "t": "p",
+     "x": "It suits busy weeks, families with more than one car, and anyone who would rather spend the time on something else. Mobile auto detailing is also easier on the car itself: it isn't pushed through brushes, and every panel is washed by hand."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "How a mobile detail works"
+    },
+    {
+     "t": "li",
+     "x": "Book. Call, text or send a booking request with your car and ZIP."
+    },
+    {
+     "t": "li",
+     "x": "We confirm. We confirm a time that works for you, at home or at work."
+    },
+    {
+     "t": "li",
+     "x": "We arrive equipped. The van brings its own water and power, so no hookups are needed."
+    },
+    {
+     "t": "li",
+     "x": "Done. You come back to a clean car."
+    },
+    {
+     "t": "h2",
+     "x": "Vehicles we detail"
+    },
+    {
+     "t": "p",
+     "x": "Cars, SUVs and pickup trucks, all at one price per package. Work trucks and family vehicles get the same care as a weekend car."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "h3",
+     "x": "Seat shampoo"
+    },
+    {
+     "t": "h3",
+     "x": "Trunk carpet"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "What do you need from me on the day?"
+    },
+    {
+     "t": "p",
+     "x": "Just access to the car and a spot where the van can park nearby. The van carries its own water and power."
+    },
+    {
+     "t": "summary",
+     "x": "Do bigger vehicles cost more?"
+    },
+    {
+     "t": "p",
+     "x": "No. The Basic Wash ($125) and the Full Detail ($199) are the same price for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "Which package should I pick?"
+    },
+    {
+     "t": "p",
+     "x": "If the car mostly needs the outside cleaned and a quick tidy inside, pick the Basic Wash. If the seats, carpet or mats need real work, pick the Full Detail."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "mobile-car-wash": {
+   "title": "Mobile Car Wash at Home or Work, Houston | Auto Glow",
+   "desc": "Mobile hand car wash at your home or office in greater Houston: foam hand wash, wheels, tire shine, sealant and a light interior clean. $125. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Hand Car Wash at Your Home or Office"
+    },
+    {
+     "t": "p",
+     "x": "A full hand wash with sealant and a light interior clean, in your driveway or office lot."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "What the Basic Wash includes"
+    },
+    {
+     "t": "h3",
+     "x": "Exterior"
+    },
+    {
+     "t": "li",
+     "x": "Front end and mirrors cleaned of bugs"
+    },
+    {
+     "t": "li",
+     "x": "Rims and tires brushed, wheel wells pressure washed"
+    },
+    {
+     "t": "li",
+     "x": "Foam and hand wash with pH-neutral soap, then hand dried"
+    },
+    {
+     "t": "li",
+     "x": "Tire shine and window wipe-down"
+    },
+    {
+     "t": "li",
+     "x": "Spray-on polymer sealant"
+    },
+    {
+     "t": "h3",
+     "x": "Light interior"
+    },
+    {
+     "t": "li",
+     "x": "Vacuum"
+    },
+    {
+     "t": "li",
+     "x": "Dash, door panels, cup holders and door jambs wiped"
+    },
+    {
+     "t": "li",
+     "x": "Interior dressing and fragrance spray"
+    },
+    {
+     "t": "h2",
+     "x": "Price"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Book a mobile car wash."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "Why not just use a drive-through car wash?"
+    },
+    {
+     "t": "p",
+     "x": "Brushes and recycled water can leave fine scratches, and they miss wheel wells, door jambs and the inside. A hand wash reaches every panel without brushes."
+    },
+    {
+     "t": "summary",
+     "x": "Does the Basic Wash clean the inside too?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, lightly: vacuum, dash, door panels, cup holders and door jambs wiped, interior dressing and a fragrance spray. For shampoo and steam, choose the Full Detail."
+    },
+    {
+     "t": "summary",
+     "x": "Is it the same price for a truck?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The Basic Wash is $125 for cars, SUVs and trucks."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "our-work": {
+   "title": "Detailing Before & After Photos, Houston | Auto Glow",
+   "desc": "Real before-and-after photos from Auto Glow mobile detailing jobs across greater Houston: wheels, seats, trunks, engine bays and finished cars.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Our Work: Real Cars, Real Results"
+    },
+    {
+     "t": "p",
+     "x": "Before-and-after photos from jobs across greater Houston."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Before and after"
+    },
+    {
+     "t": "p",
+     "x": "Real cars from real jobs, photographed where they were parked."
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "h3",
+     "x": "Seat shampoo"
+    },
+    {
+     "t": "h3",
+     "x": "Trunk carpet"
+    },
+    {
+     "t": "h3",
+     "x": "Engine bay"
+    },
+    {
+     "t": "h2",
+     "x": "Finished cars"
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "paint-correction": {
+   "title": "Paint Correction & Swirl Removal Houston | Auto Glow",
+   "desc": "Mobile paint correction in greater Houston: polishing out swirl marks and light scratches, with clay bar prep. Quote by photo. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Paint Correction in Houston"
+    },
+    {
+     "t": "p",
+     "x": "Swirl marks and light scratches polished out at your home, with clay bar prep."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "What paint correction is"
+    },
+    {
+     "t": "p",
+     "x": "Paint correction is machine polishing that removes a very thin layer of clear coat to level out swirl marks, light scratches and haze. The paint is first washed and treated with a clay bar, which lifts bonded grime so the polish works on clean paint. The result is clearer, glossier paint that reflects light evenly again."
+    },
+    {
+     "t": "h3",
+     "x": "What it can't fix"
+    },
+    {
+     "t": "p",
+     "x": "Scratches deep enough to catch a fingernail, chips through to the primer, and peeling clear coat need body shop work, not polishing."
+    },
+    {
+     "t": "h2",
+     "x": "Price"
+    },
+    {
+     "t": "p",
+     "x": "Quoted from photos. Text 2 or 3 photos of the paint in daylight, or send a booking request and mention paint correction."
+    },
+    {
+     "t": "h2",
+     "x": "Protect it afterwards"
+    },
+    {
+     "t": "p",
+     "x": "Freshly corrected paint is the best base for ceramic coating. A regular hand wash also helps keep new swirls away."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Areas we serve"
+    },
+    {
+     "t": "p",
+     "x": "We come to homes and workplaces across greater Houston, including Garden Oaks & Oak Forest, Houston Heights, Memorial Villages, Rice Military, Spring Branch, Jersey Village, River Oaks & Upper Kirby, West University & Bellaire, Cypress, Rosenberg, Richmond, Sugar Land, Katy. See every area we cover."
+    },
+    {
+     "t": "p",
+     "x": "Not sure we reach you? Text your ZIP and we'll tell you right away."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "What does paint correction fix?"
+    },
+    {
+     "t": "p",
+     "x": "Swirl marks, light scratches and dull, hazy paint that sit in the top layer of the clear coat. Deep scratches that go through the clear coat can't be polished out."
+    },
+    {
+     "t": "summary",
+     "x": "How much does paint correction cost?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the car's size and the paint's condition, so it's quoted from photos. Text 2 or 3 photos to (346) 208-2790."
+    },
+    {
+     "t": "summary",
+     "x": "Should I get ceramic coating after?"
+    },
+    {
+     "t": "p",
+     "x": "Many owners do, because the coating helps protect the freshly corrected paint. See ceramic coating."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "pricing": {
+   "title": "Mobile Detailing Prices Houston | Auto Glow",
+   "desc": "Mobile car wash $125 and full detail $199, one price for cars, SUVs and trucks, across greater Houston. Paint correction and ceramic coating by quote.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Detailing Prices"
+    },
+    {
+     "t": "p",
+     "x": "Simple prices, the same for cars, SUVs and trucks."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Package prices"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. The van brings its own water and power."
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "How much does a mobile detail cost?"
+    },
+    {
+     "t": "p",
+     "x": "The Basic Wash is $125 and the Full Detail is $199, for any car, SUV or truck."
+    },
+    {
+     "t": "summary",
+     "x": "Why are paint correction and ceramic coating quoted?"
+    },
+    {
+     "t": "p",
+     "x": "The work depends on the paint's condition, so a couple of photos give an accurate price before anything is booked."
+    },
+    {
+     "t": "summary",
+     "x": "Is there a charge for water or power?"
+    },
+    {
+     "t": "p",
+     "x": "No. The van brings its own."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "privacy": {
+   "title": "Privacy Policy | Auto Glow",
+   "desc": "How Auto Glow Mobile Carwash &amp; Detail handles the information sent through its website.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Privacy Policy"
+    },
+    {
+     "t": "h2",
+     "x": "In plain words"
+    },
+    {
+     "t": "li",
+     "x": "This website has no forms, no accounts, no cookies, no tracking and no ads."
+    },
+    {
+     "t": "li",
+     "x": "It doesn't load anything from other companies: the fonts and photos are stored on this site."
+    },
+    {
+     "t": "li",
+     "x": "When you call, text or email us, it goes from your phone or email to ours. We use your details only to reply and do the job, and we never sell or share them."
+    },
+    {
+     "t": "li",
+     "x": "Like any website, the host that serves these pages briefly handles your connection so the page can load. We don't receive or keep that information."
+    },
+    {
+     "t": "li",
+     "x": "To ask about or delete anything you sent us, email autoglowmobilewash@gmail.com or text (346) 208-2790."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "rice-military-tx": {
+   "title": "Mobile Car Detailing in Rice Military, TX | Auto Glow",
+   "desc": "Mobile car detailing in Rice Military, Washington Avenue, Cottage Grove and Crestwood. Hand washes and full details at your townhome. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Rice Military and Washington Avenue"
+    },
+    {
+     "t": "p",
+     "x": "Townhome garages, tight streets and Memorial Park mornings: the detail comes to your door."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Rice Military and the streets around Washington Avenue are mostly townhomes with ground-floor garages and not much guest parking. Auto Glow plans around that. Tell us how you park and the van sets up close by, then washes and details the car at your door in Rice Military, Cottage Grove, Crestwood, the Memorial Park area or along Washington Avenue."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Rice Military"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Made for townhome living"
+    },
+    {
+     "t": "p",
+     "x": "With no room for a bucket and hose at most townhomes, a mobile detail is often the only way to get a hand wash without leaving home. The Basic Wash handles the outside with a foam hand wash, wheels, tire shine and sealant, plus a light interior clean. The Full Detail adds a deep interior clean with shampoo and steam, a good reset after weekends of gym bags, takeout and Memorial Park runs."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Rice Military"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Rice Military neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Rice Military, including Rice Military, Washington Avenue, Cottage Grove, Crestwood, Memorial Park area, First Ward. ZIP codes 77007. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "Garages and guest spots"
+    },
+    {
+     "t": "p",
+     "x": "If the car is in a narrow garage, the van may need the car pulled out onto the drive. Mention your community's rules on washing and guest parking when you book."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Rice Military customers"
+    },
+    {
+     "t": "summary",
+     "x": "I live in a townhome with no driveway. Can you still come?"
+    },
+    {
+     "t": "p",
+     "x": "Often, yes. Tell us how and where you park, and we'll confirm the setup before the visit."
+    },
+    {
+     "t": "summary",
+     "x": "Do you need my water or power?"
+    },
+    {
+     "t": "p",
+     "x": "No. The van brings its own water and power."
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail my car at work instead?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if the property allows it. Share the address and where you park when you book."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in Rice Military?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Houston Heights · Memorial Villages · River Oaks & Upper Kirby · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "richmond-tx": {
+   "title": "Mobile Car Detailing in Richmond, TX | Auto Glow",
+   "desc": "Mobile car detailing in Richmond, TX: hand washes and full details at your home in Harvest Green, Aliana, Pecan Grove and more. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Richmond, TX"
+    },
+    {
+     "t": "p",
+     "x": "Keep a new car looking new, or bring back one that's been through a few Texas summers."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Richmond keeps growing west along the Grand Parkway, and a lot of the cars here are as new as the houses. Auto Glow comes to your driveway in Harvest Green, Aliana, Pecan Grove and the rest of Richmond to keep that new-car finish, or to bring back one that has seen a few summers."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Richmond"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Keeping a new car looking new"
+    },
+    {
+     "t": "p",
+     "x": "The first years are when paint care pays off most. Houston sun, sprinklers with hard water and bird droppings on a hot afternoon all mark fresh clear coat fast. A regular hand wash with sealant keeps ahead of it, and a body wax with the Full Detail adds another layer. For longer protection, ask about ceramic coating, which is quoted from a few photos of the car."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Richmond"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Richmond neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Richmond, including Harvest Green, Aliana, Pecan Grove, Long Meadow Farms, Veranda, Waterside Estates, Lakes of Mission Grove, downtown Richmond. ZIP codes 77406, 77407 and 77469. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "HOA-friendly driveway washing"
+    },
+    {
+     "t": "p",
+     "x": "Many Richmond communities have rules about driveway work and water in the street. Mention your HOA's rule when you book and the setup will be planned around it. In an apartment or rental? Tell us the property so parking can be checked first."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Richmond customers"
+    },
+    {
+     "t": "summary",
+     "x": "Is ceramic coating worth it on a new car?"
+    },
+    {
+     "t": "p",
+     "x": "For a car you plan to keep, it can be: it makes the paint easier to clean and adds protection from sun and water spots. It's quoted from photos."
+    },
+    {
+     "t": "summary",
+     "x": "Do you serve the newer communities along the Grand Parkway?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, including Harvest Green, Veranda and Lakes of Mission Grove. Text your address if you're unsure."
+    },
+    {
+     "t": "summary",
+     "x": "Can you come to my office instead of my home?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We come to workplaces too. Tell us where the car is parked when you book."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in Richmond?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Rosenberg · Sugar Land · Katy · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "river-oaks-upper-kirby-tx": {
+   "title": "Mobile Car Detailing River Oaks & Upper Kirby | Auto Glow",
+   "desc": "Mobile car detailing in River Oaks, Upper Kirby, Afton Oaks and Avalon Place: hand washes, full details and paint care at home. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in River Oaks and Upper Kirby"
+    },
+    {
+     "t": "p",
+     "x": "Estate drives in River Oaks, condo garages in Upper Kirby: the detail comes to you."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "In River Oaks and Afton Oaks the car is usually in a private drive. In Upper Kirby it's often in a condo or office garage. Auto Glow works at homes and, where the building allows it, at garages and workplaces, washing and detailing the car with the van's own water and power."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in River Oaks & Upper Kirby"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Detailing at condos and office garages"
+    },
+    {
+     "t": "p",
+     "x": "Many high-rise and condo garages have rules about washing. Before booking a garage visit, check with the building, then tell us the rules and where the car is parked. Where a full wash isn't allowed, an interior-focused visit may still be possible. At homes, the Full Detail covers the inside and out, and paint correction and ceramic coating are quoted from photos."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in River Oaks & Upper Kirby"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "River Oaks & Upper Kirby neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover River Oaks & Upper Kirby, including River Oaks, Upper Kirby, Afton Oaks, Avalon Place, Royden Oaks. ZIP codes 77019, 77098 and 77027. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from River Oaks & Upper Kirby customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail my car in my condo garage?"
+    },
+    {
+     "t": "p",
+     "x": "If the building allows it. Check the building's rules, then tell us where the car is parked when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Do you do ceramic coating at home?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. It's quoted from 2 or 3 daylight photos of the paint."
+    },
+    {
+     "t": "summary",
+     "x": "Can you come to my office in Upper Kirby?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if the property allows it. Share the address and parking spot when you book."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in River Oaks?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "West University & Bellaire · Rice Military · Memorial Villages · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "rosenberg-tx": {
+   "title": "Mobile Car Detailing in Rosenberg, TX | Auto Glow",
+   "desc": "Mobile car detailing and hand washes in Rosenberg, TX, plus Pleak, Fresno and Thompsons. Full details at your home. Call (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Rosenberg, TX"
+    },
+    {
+     "t": "p",
+     "x": "Hand washes and full details in your Rosenberg driveway, with the van's own water and power."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Auto Glow brings the car wash and detail to you in Rosenberg. Whether you're in Bonbrook Plantation, Summer Lakes or a few miles out on a county road, the van pulls up with everything needed and leaves you with a clean truck or car, without a trip across town."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Rosenberg"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Built for Rosenberg trucks, SUVs and work vehicles"
+    },
+    {
+     "t": "p",
+     "x": "A lot of Rosenberg driving isn't on smooth city streets. Farm roads, construction around the new subdivisions and the Brazos bottomland leave dust in the vents and caked mud in the wheel wells. The Basic Wash pressure-washes the wheel wells and hand-washes the lower panels, and the Full Detail shampoos the dirt out of the carpet and mats where it hides. Work trucks get the same care as a weekend car, at the same price."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Rosenberg"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Rosenberg neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Rosenberg, including Bonbrook Plantation, Walnut Creek, Summer Lakes, Briarwood Crossing, Kingdom Heights, Old Orchard, historic downtown Rosenberg. ZIP codes 77471 and nearby. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h3",
+     "x": "Also serving Pleak, Fresno and Thompsons"
+    },
+    {
+     "t": "p",
+     "x": "Pleak: homes on bigger lots south of Rosenberg, with plenty of room to work. Fresno: the newer communities east toward Missouri City. Thompsons: the quieter stretch along the Brazos, by appointment."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Rosenberg customers"
+    },
+    {
+     "t": "summary",
+     "x": "Do you come out to homes outside city limits, like Pleak or Thompsons?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Call or text your address and we'll find a time."
+    },
+    {
+     "t": "summary",
+     "x": "Can you get mud out of the carpet?"
+    },
+    {
+     "t": "p",
+     "x": "Heavy mud needs the Full Detail, which shampoos the carpet, mats and trunk rather than just vacuuming them."
+    },
+    {
+     "t": "summary",
+     "x": "Does my HOA allow a mobile wash in the driveway?"
+    },
+    {
+     "t": "p",
+     "x": "Most do. If your HOA has a rule about driveway washing, mention it when you book so the setup fits it."
+    },
+    {
+     "t": "summary",
+     "x": "Is a truck the same price as a car?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The Basic Wash and the Full Detail are each one price for cars, SUVs and trucks."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Richmond · Sugar Land · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "service-areas": {
+   "title": "Mobile Detailing Service Areas, Greater Houston | Auto Glow",
+   "desc": "Auto Glow comes to homes and workplaces across greater Houston: Fort Bend, Katy, the north and northwest suburbs, the east side and the Bay Area.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Areas We Serve Across Greater Houston"
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Auto Glow is a mobile service, so the van comes to you. These are the areas covered today. If your neighborhood isn't listed, text your ZIP and we'll let you know."
+    },
+    {
+     "t": "h2",
+     "x": "Northwest Houston"
+    },
+    {
+     "t": "li",
+     "x": "Garden Oaks & Oak Forest"
+    },
+    {
+     "t": "li",
+     "x": "Houston Heights"
+    },
+    {
+     "t": "li",
+     "x": "Spring Branch"
+    },
+    {
+     "t": "li",
+     "x": "Jersey Village"
+    },
+    {
+     "t": "li",
+     "x": "Memorial Villages"
+    },
+    {
+     "t": "li",
+     "x": "Rice Military"
+    },
+    {
+     "t": "li",
+     "x": "Energy Corridor"
+    },
+    {
+     "t": "h2",
+     "x": "Inside the Loop and southwest"
+    },
+    {
+     "t": "li",
+     "x": "River Oaks & Upper Kirby"
+    },
+    {
+     "t": "li",
+     "x": "West University & Bellaire"
+    },
+    {
+     "t": "li",
+     "x": "Galleria"
+    },
+    {
+     "t": "li",
+     "x": "Montrose"
+    },
+    {
+     "t": "li",
+     "x": "Meyerland"
+    },
+    {
+     "t": "li",
+     "x": "Midtown"
+    },
+    {
+     "t": "li",
+     "x": "Downtown"
+    },
+    {
+     "t": "h2",
+     "x": "North and northwest suburbs"
+    },
+    {
+     "t": "li",
+     "x": "Cypress"
+    },
+    {
+     "t": "li",
+     "x": "Tomball"
+    },
+    {
+     "t": "li",
+     "x": "Spring"
+    },
+    {
+     "t": "li",
+     "x": "Klein"
+    },
+    {
+     "t": "li",
+     "x": "The Woodlands"
+    },
+    {
+     "t": "li",
+     "x": "Magnolia"
+    },
+    {
+     "t": "li",
+     "x": "Pinehurst"
+    },
+    {
+     "t": "li",
+     "x": "Porter"
+    },
+    {
+     "t": "h2",
+     "x": "Fort Bend and Katy"
+    },
+    {
+     "t": "li",
+     "x": "Sugar Land"
+    },
+    {
+     "t": "li",
+     "x": "Katy"
+    },
+    {
+     "t": "li",
+     "x": "Richmond"
+    },
+    {
+     "t": "li",
+     "x": "Rosenberg"
+    },
+    {
+     "t": "li",
+     "x": "Cinco Ranch"
+    },
+    {
+     "t": "li",
+     "x": "Missouri City"
+    },
+    {
+     "t": "li",
+     "x": "Stafford"
+    },
+    {
+     "t": "li",
+     "x": "Sienna"
+    },
+    {
+     "t": "li",
+     "x": "Fulshear"
+    },
+    {
+     "t": "li",
+     "x": "Mission Bend"
+    },
+    {
+     "t": "li",
+     "x": "Pleak"
+    },
+    {
+     "t": "li",
+     "x": "Fresno"
+    },
+    {
+     "t": "li",
+     "x": "Thompsons"
+    },
+    {
+     "t": "li",
+     "x": "Needville"
+    },
+    {
+     "t": "li",
+     "x": "Arcola"
+    },
+    {
+     "t": "h2",
+     "x": "Northeast and East"
+    },
+    {
+     "t": "li",
+     "x": "Humble"
+    },
+    {
+     "t": "li",
+     "x": "Atascocita"
+    },
+    {
+     "t": "li",
+     "x": "Kingwood"
+    },
+    {
+     "t": "li",
+     "x": "Huffman"
+    },
+    {
+     "t": "li",
+     "x": "Crosby"
+    },
+    {
+     "t": "li",
+     "x": "Highlands"
+    },
+    {
+     "t": "li",
+     "x": "Channelview"
+    },
+    {
+     "t": "li",
+     "x": "Baytown"
+    },
+    {
+     "t": "h2",
+     "x": "South and Bay Area"
+    },
+    {
+     "t": "li",
+     "x": "Pearland"
+    },
+    {
+     "t": "li",
+     "x": "Manvel"
+    },
+    {
+     "t": "li",
+     "x": "Friendswood"
+    },
+    {
+     "t": "li",
+     "x": "League City"
+    },
+    {
+     "t": "li",
+     "x": "Alvin"
+    },
+    {
+     "t": "li",
+     "x": "Pasadena"
+    },
+    {
+     "t": "li",
+     "x": "Deer Park"
+    },
+    {
+     "t": "li",
+     "x": "La Porte"
+    },
+    {
+     "t": "li",
+     "x": "Seabrook"
+    },
+    {
+     "t": "li",
+     "x": "Clear Lake"
+    },
+    {
+     "t": "li",
+     "x": "Webster"
+    },
+    {
+     "t": "li",
+     "x": "Kemah"
+    },
+    {
+     "t": "li",
+     "x": "Dickinson"
+    },
+    {
+     "t": "h2",
+     "x": "Where we work"
+    },
+    {
+     "t": "p",
+     "x": "Auto Glow is mobile and comes to you across greater Houston. There is no shop to visit. See every area we cover."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "services": {
+   "title": "Mobile Detailing Services & Prices, Houston | Auto Glow",
+   "desc": "Every Auto Glow service with its price: Basic Wash $125, Full Detail $199, interior detailing, paint correction, ceramic coating and more. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Detailing Services and Prices"
+    },
+    {
+     "t": "p",
+     "x": "Every service at a glance. Open one for the details, or go to its own page."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "h2",
+     "x": "Services and prices"
+    },
+    {
+     "t": "summary",
+     "x": "Basic Wash (mobile car wash)$125"
+    },
+    {
+     "t": "p",
+     "x": "Foam pre-wash and hand wash with pH-neutral soap, hand dry, rims and tires brushed, wheel wells pressure washed, tire shine, windows, spray-on polymer sealant, plus a light interior clean."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Full Detail (interior and exterior)$199"
+    },
+    {
+     "t": "p",
+     "x": "Interior deep clean with shampoo of seats, carpet, mats and trunk, steam cleaning of vents, buttons and tight spaces, UV protectant on trim, then a snow foam hand wash and body wax."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Interior DetailingPart of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed; cup holders, vents, buttons and door panels steam cleaned; plastic trim protected."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Car Steam CleaningPart of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Steam cleaning of seats, cup holders, vents, buttons, door panels and tight spaces."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Car WaxingPart of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Body wax applied by hand after the wash for shine and an extra layer on the clear coat."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Paint CorrectionQuote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Clay bar prep and machine polishing to reduce swirl marks and light scratches."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Clay Bar TreatmentPart of paint correction"
+    },
+    {
+     "t": "p",
+     "x": "Bonded dirt lifted from the paint before polish, wax or coating."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Ceramic CoatingQuote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Paint washed and prepped, then a ceramic coating applied for a glossy, easier-to-clean finish."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Headlight RestorationAsk for a price"
+    },
+    {
+     "t": "p",
+     "x": "Cloudy or yellowed headlight lenses cleaned and polished."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "summary",
+     "x": "Engine Bay CleaningAsk for a price"
+    },
+    {
+     "t": "p",
+     "x": "Dirt and grime cleaned out of the engine bay."
+    },
+    {
+     "t": "p",
+     "x": "See full details · Book"
+    },
+    {
+     "t": "h2",
+     "x": "Common questions"
+    },
+    {
+     "t": "summary",
+     "x": "Is the price the same for SUVs and trucks?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. The Basic Wash ($125) and the Full Detail ($199) are one price for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "How do I get a price for paint correction or ceramic coating?"
+    },
+    {
+     "t": "p",
+     "x": "Text 2 or 3 daylight photos of the paint to (346) 208-2790."
+    },
+    {
+     "t": "summary",
+     "x": "Can I add headlight restoration or engine bay cleaning to a wash?"
+    },
+    {
+     "t": "p",
+     "x": "Ask when you book. Call or text (346) 208-2790."
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "spring-branch-tx": {
+   "title": "Mobile Car Detailing in Spring Branch, TX | Auto Glow",
+   "desc": "Mobile car washes and full details in Spring Branch, Spring Shadows and along Long Point. Cars, SUVs and work trucks, one price. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Spring Branch"
+    },
+    {
+     "t": "p",
+     "x": "Daily drivers, family cars and work trucks, washed and detailed in your Spring Branch driveway."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Spring Branch is a mix of ranch homes on big lots, new builds and busy streets like Long Point and Gessner. Auto Glow comes to your driveway in Spring Branch, Spring Shadows or Westview, and to workplaces nearby, with its own water and power."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Spring Branch"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "More than one car at the same address"
+    },
+    {
+     "t": "p",
+     "x": "A lot of Spring Branch homes have two or three vehicles in the drive, often a work truck next to the family car. Both can be done in one visit: book each one and we'll plan the time. Each package is one price for cars, SUVs and trucks, so the pickup costs the same as the sedan. Work trucks get the wheel wells pressure washed and the cab cleaned in the Basic Wash, and the Full Detail shampoos the dirt out of the carpet and mats."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Spring Branch"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Spring Branch neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Spring Branch, including Spring Branch, Spring Shadows, Westview, Long Point area, Spring Branch West. ZIP codes 77055, 77080 and 77043. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Spring Branch customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you do two cars in one visit?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Book both and we'll plan enough time at your address."
+    },
+    {
+     "t": "summary",
+     "x": "Is a work truck the same price as a car?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Each package is one price for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "Do you come to businesses on Long Point or Gessner?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if the property allows it. Share the address and where the vehicle is parked."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in Spring Branch?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Memorial Villages · Garden Oaks & Oak Forest · Jersey Village · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "sugar-land-tx": {
+   "title": "Mobile Car Detailing in Sugar Land, TX | Auto Glow",
+   "desc": "Mobile car and auto detailing in Sugar Land at your home or office: First Colony, Telfair, Riverstone and more. Hand washes and full details. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in Sugar Land, TX"
+    },
+    {
+     "t": "p",
+     "x": "Your car sits in a parking lot all day anyway. It can be detailed right there."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "Your car sits in a parking lot for eight hours a day anyway. Auto Glow can detail it right there, at your office near Town Square or along Highway 6, or at home in First Colony, Telfair or Riverstone. Mobile auto detailing in Sugar Land means the car gets cleaned while you get on with your day."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in Sugar Land"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Detailing at your Sugar Land office"
+    },
+    {
+     "t": "p",
+     "x": "Book a weekday time, tell us the building and where you park, and the van does the rest. Some office properties have rules about washing in the lot, so it's worth checking with the building first. Commuter interiors get the most out of the Full Detail: seats and carpet shampooed, vents and buttons steam cleaned, and a UV protectant on the trim against the heat. More on interior detailing."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in Sugar Land"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "Sugar Land neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover Sugar Land, including First Colony, Telfair, Riverstone, New Territory, Greatwood, Sugar Creek, Avalon, Imperial. ZIP codes 77478, 77479 and 77498. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from Sugar Land customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail my car at work in Sugar Land?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if the property allows it. Share the address and where you park when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Do you serve Greatwood and New Territory?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Both are inside our Sugar Land service area."
+    },
+    {
+     "t": "summary",
+     "x": "What does an interior detail include?"
+    },
+    {
+     "t": "p",
+     "x": "A deep clean with shampoo of seats, carpet, mats and trunk, steam cleaning of vents, buttons and tight spaces, and UV protectant on the plastic trim."
+    },
+    {
+     "t": "summary",
+     "x": "How much does a mobile detail cost in Sugar Land?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "Richmond · Rosenberg · Katy · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  },
+  "west-university-bellaire-tx": {
+   "title": "Mobile Car Detailing West University & Bellaire | Auto Glow",
+   "desc": "Mobile car detailing in West University Place, Bellaire and Southside Place. Family SUVs and commuter cars detailed at home. (346) 208-2790.",
+   "blocks": [
+    {
+     "t": "h1",
+     "x": "Mobile Car Detailing in West University Place and Bellaire"
+    },
+    {
+     "t": "p",
+     "x": "School runs, Medical Center shifts and weekend sports: the family cars get done in your driveway."
+    },
+    {
+     "t": "p",
+     "x": "★★★★★ 4.8 stars from 25 Google reviews"
+    },
+    {
+     "t": "p",
+     "x": "West University Place, Southside Place and Bellaire are close to the Texas Medical Center and full of busy households, so the cars rarely get a free hour. Auto Glow comes to your driveway, on a day off or while you work from home, and washes or details them there."
+    },
+    {
+     "t": "h2",
+     "x": "Recent work in West University & Bellaire"
+    },
+    {
+     "t": "h3",
+     "x": "Wheels and tires"
+    },
+    {
+     "t": "p",
+     "x": "See more of our work"
+    },
+    {
+     "t": "h2",
+     "x": "Fitting a detail around long shifts"
+    },
+    {
+     "t": "p",
+     "x": "If you work long or odd shifts, a car detail is easy to put off. Book a time on a day off and the van does the work while you rest. Family SUVs get the most from the Full Detail: seats, carpet, mats and trunk shampooed, cup holders, vents and buttons steam cleaned and the trim protected against the heat. For the weekly upkeep, the Basic Wash keeps tree drip, pollen and road film off the paint."
+    },
+    {
+     "t": "h2",
+     "x": "Detailing packages in West University & Bellaire"
+    },
+    {
+     "t": "p",
+     "x": "One price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos of the car. See every service."
+    },
+    {
+     "t": "h3",
+     "x": "Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "$199"
+    },
+    {
+     "t": "p",
+     "x": "Inside and out: interior deep clean with shampoo and steam, plus a snow foam hand wash and wax."
+    },
+    {
+     "t": "h3",
+     "x": "Basic Wash"
+    },
+    {
+     "t": "p",
+     "x": "$125"
+    },
+    {
+     "t": "p",
+     "x": "Exterior hand wash with polymer sealant, wheels and tires, plus a light interior clean."
+    },
+    {
+     "t": "h3",
+     "x": "Interior Detailing"
+    },
+    {
+     "t": "p",
+     "x": "Part of the $199 Full Detail"
+    },
+    {
+     "t": "p",
+     "x": "Seats, carpet, mats and trunk shampooed, steam-cleaned vents and buttons, UV protectant."
+    },
+    {
+     "t": "h3",
+     "x": "Paint Correction"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Polishing out swirl marks and light scratches, with clay bar prep."
+    },
+    {
+     "t": "h3",
+     "x": "Ceramic Coating"
+    },
+    {
+     "t": "p",
+     "x": "Quote by photo"
+    },
+    {
+     "t": "p",
+     "x": "Long-lasting protection that makes the paint easier to keep clean."
+    },
+    {
+     "t": "h2",
+     "x": "West University & Bellaire neighborhoods we serve"
+    },
+    {
+     "t": "p",
+     "x": "We cover West University & Bellaire, including West University Place, Bellaire, Southside Place, Southampton, Braes Heights. ZIP codes 77005 and 77401. Outside these? Text your address and we'll confirm."
+    },
+    {
+     "t": "h2",
+     "x": "What customers say"
+    },
+    {
+     "t": "p",
+     "x": "4.8 stars from 25 reviews on Google."
+    },
+    {
+     "t": "p",
+     "x": "Search \"Auto Glow Mobile Carwash & Detail\" on Google to read them."
+    },
+    {
+     "t": "h2",
+     "x": "Questions from West University & Bellaire customers"
+    },
+    {
+     "t": "summary",
+     "x": "Can you detail my car while I sleep after a night shift?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, as long as the van can reach the car. Share access details when you book."
+    },
+    {
+     "t": "summary",
+     "x": "Is a three-row SUV more expensive?"
+    },
+    {
+     "t": "p",
+     "x": "No. Each package is one price for cars, SUVs and trucks."
+    },
+    {
+     "t": "summary",
+     "x": "Do you serve Bellaire and Southside Place?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, along with West University Place."
+    },
+    {
+     "t": "summary",
+     "x": "How much is a mobile detail in West U?"
+    },
+    {
+     "t": "p",
+     "x": "The same prices as everywhere we work: see pricing."
+    },
+    {
+     "t": "h2",
+     "x": "Nearby"
+    },
+    {
+     "t": "p",
+     "x": "River Oaks & Upper Kirby · Memorial Villages · Sugar Land · All areas"
+    },
+    {
+     "t": "h2",
+     "x": "Ready for a clean car?"
+    },
+    {
+     "t": "p",
+     "x": "Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you."
+    }
+   ],
+   "images": []
+  }
+ }
+}

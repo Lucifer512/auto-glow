@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Glow midnight and ember sample</title>
+<meta name="claude:search" content="Color sample of a homepage for Auto Glow, a mobile car wash and detailing business in Houston. Black page with red accents, giant condensed headlines, a foam-covered sports car hero, numbered service rows with prices, before and after sliders, service areas and FAQ. Also called a landing page concept or website redesign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: black body, one red accent from the logo, giant Anton type, photos do the talking.
+   Light "paper" band for the why/process sections gives rhythm, like the reference's white hero. */
+:root{
+  --black:#070B14; --ink:#0F1626; --line:#1F2A40;
+  --red:#FF5A1F; --red-dk:#c9400f; --chrome:#C9D1DB;
+  --gold:#f5c800;
+  --paper:#E8ECF1; --paper-ink:#0B1220; --mute:#9AA6B8; --mute-dk:#4d586b;
+  --display:"Anton","Impact",sans-serif; --label:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:#F3F5F8;font:400 18px/1.6 var(--body);padding-bottom:64px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 40px}}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.95;text-wrap:balance}
+.label{font:600 15px/1 var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 17px/1 var(--label);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:18px 28px;min-height:54px;border:2px solid var(--red);background:var(--red);color:#070B14;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:#F3F5F8;border-color:#F3F5F8;color:var(--black)}
+.btn.ghost{background:transparent;border-color:#F3F5F8;color:#F3F5F8}
+.btn.ghost:hover{background:#F3F5F8;color:var(--black)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:var(--black);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:52px;height:52px}
+.brand b{font:400 26px/1 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.brand b i{font-style:normal;color:var(--gold)}
+nav{display:none;gap:34px}
+nav a{font:600 16px/1 var(--label);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#ddd}
+nav a:hover{color:var(--red)}
+.hdr-r{display:flex;align-items:center;gap:20px}
+.hdr-r .tel{display:none;font:600 18px var(--label);letter-spacing:.06em;text-decoration:none}
+.hdr .btn{padding:12px 20px;min-height:44px;font-size:15px}
+@media(min-width:960px){nav{display:flex}.hdr-r .tel{display:block}.hdr{height:92px}.brand img{width:64px;height:64px}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:#070B14;border-bottom:1px solid var(--line)}
+.hero-img{position:absolute;inset:-6% 0 -6% 0;width:100%;height:112%;object-fit:cover;object-position:60% 50%;opacity:.62;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#070B14 0%,rgba(7,11,20,.55) 48%,rgba(7,11,20,0) 100%),linear-gradient(0deg,#070B14 0%,rgba(7,11,20,0) 40%)}
+.hero .slash{position:absolute;z-index:1;top:0;bottom:0;right:14%;width:46px;background:var(--red);transform:skewX(-18deg);opacity:.95;display:none}
+@media(min-width:900px){.hero .slash{display:block}}
+.hero-in{position:relative;z-index:2;padding:64px 0 52px;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end}
+@media(min-width:900px){.hero-in{min-height:720px;padding:100px 0 72px}}
+.hero h1{font-size:clamp(4.6rem,19vw,13.5rem);letter-spacing:-.005em}
+.hero h1 span{display:block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span:nth-child(1){background:linear-gradient(180deg,#fff 0%,#C9D1DB 48%,#8F9BAD 52%,#E6EBF1 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 span:nth-child(2){color:var(--red);margin-top:.03em;animation-delay:.12s}
+.hero h1 small{display:inline-block;font-size:.34em;vertical-align:.5em;margin-left:.2em}
+@keyframes rise{from{transform:translateY(38px)}to{transform:none}}
+.hero-sub{max-width:520px;margin-top:28px;font-size:20px;color:#e2e2e2}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:34px;font:600 15px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.hero-meta .star{color:var(--gold);letter-spacing:.1em}
+@media(prefers-reduced-motion:reduce){.hero h1 span{animation:none}.hero-img{transform:none!important}}
+
+/* trust bar */
+.trust{background:var(--paper);color:var(--paper-ink)}
+.trust ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr}
+.trust li{padding:20px 0;border-top:1px solid #c3cad4;font:700 19px/1.2 var(--label);letter-spacing:.1em;text-transform:uppercase;display:flex;gap:14px;align-items:center}
+.trust li:first-child{border-top:0}
+.trust li em{font:400 26px/1 var(--display);color:var(--red);font-style:normal;min-width:44px}
+@media(min-width:760px){.trust ul{grid-template-columns:repeat(3,1fr)}.trust li{border-top:0;border-left:1px solid #c3cad4;padding:28px 28px}.trust li:first-child{border-left:0;padding-left:0}}
+
+/* why */
+.why{background:var(--paper);color:var(--paper-ink);padding:72px 0 96px}
+.why-g{display:grid;gap:40px}
+.why h2{font-size:clamp(3rem,8.4vw,6.6rem)}
+.why h2 span{color:var(--red)}
+.why p{font-size:19px;line-height:1.7;max-width:62ch;color:#2b2b2b}
+.why .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#222}
+.why .ph img{width:100%;height:100%;object-fit:cover}
+.why .ph figcaption{position:absolute;left:0;bottom:0;background:var(--black);color:#fff;font:600 14px var(--label);letter-spacing:.14em;text-transform:uppercase;padding:10px 16px}
+.why .stat{display:flex;gap:36px;margin-top:34px;padding-top:26px;border-top:2px solid var(--paper-ink)}
+.why .stat b{display:block;font:400 54px/1 var(--display);color:var(--red)}
+.why .stat span{font:600 14px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--mute-dk)}
+@media(min-width:960px){.why-g{grid-template-columns:1.25fr .75fr;gap:72px;align-items:start}.why{padding:110px 0 130px}}
+
+/* services */
+.sec{padding:84px 0}
+@media(min-width:960px){.sec{padding:120px 0}}
+.sec-h{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end;margin-bottom:44px}
+.sec-h h2{font-size:clamp(3rem,8.4vw,6.6rem);margin-top:14px}
+.sec-h h2 span{color:var(--red)}
+.rows{list-style:none;padding:0;border-top:1px solid var(--line)}
+.row a{display:grid;grid-template-columns:56px 1fr auto;gap:8px 18px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative}
+.row .n{font:400 34px/1 var(--display);color:#555;transition:color .2s}
+.row h3{font-size:clamp(1.9rem,4.6vw,3.4rem);transition:transform .25s,color .2s}
+.row .d{grid-column:2/4;color:var(--mute);font-size:17px;max-width:60ch}
+.row .p{font:400 clamp(1.5rem,3.4vw,2.4rem)/1 var(--display);text-align:right;white-space:nowrap}
+.row .p small{display:block;font:600 13px var(--label);letter-spacing:.14em;color:var(--gold);margin-top:4px}
+.row .p.q{font:700 clamp(1rem,2vw,1.35rem)/1.1 var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.row .th{display:none}
+@media(min-width:960px){
+  .row a{grid-template-columns:80px 1fr 160px 220px;padding:34px 0}
+  .row .d{grid-column:auto;grid-row:auto;font-size:16px}
+  .row .th{display:block;width:160px;height:96px;object-fit:cover;filter:grayscale(1) contrast(1.1);transition:filter .3s}
+  .row a:hover .th{filter:none}
+  .row a:hover h3{transform:translateX(12px);color:var(--red)}
+  .row a:hover .n{color:var(--red)}
+  .row .d{display:none}
+  .row .ttl{display:block}
+}
+.row:focus-within h3{color:var(--red)}
+.note{margin-top:26px;color:var(--mute);font-size:16px}
+
+/* before / after */
+.ba-sec{background:#111;border-block:1px solid var(--line)}
+.ba-g{display:grid;gap:28px}
+@media(min-width:900px){.ba-g{grid-template-columns:repeat(3,1fr);gap:24px}}
+.ba h3{font:700 22px var(--label);letter-spacing:.12em;margin-bottom:12px;text-transform:uppercase}
+.cmp{position:relative;aspect-ratio:4/3;overflow:hidden;background:#000;--x:50%;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .a{clip-path:inset(0 0 0 var(--x))}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;background:var(--red);transform:translateX(-50%);pointer-events:none}
+.cmp .bar::after{content:"\2194";position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:var(--red);transform:translate(-50%,-50%);display:grid;place-items:center;font-size:20px}
+.cmp .tag{position:absolute;bottom:10px;padding:5px 10px;background:var(--black);font:600 13px var(--label);letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.cmp .tag.b{left:10px}.cmp .tag.f{right:10px;background:var(--red)}
+.cmp:focus-within{outline:3px solid var(--gold)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.gal figure{overflow:hidden;aspect-ratio:1/1;background:#111}
+.gal figure:nth-child(1){grid-column:span 2;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,1fr);gap:10px}.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.gal figure{aspect-ratio:4/3}}
+
+/* process */
+.proc{background:var(--paper);color:var(--paper-ink)}
+.proc .sec-h h2{color:var(--paper-ink)}
+.steps{list-style:none;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{padding:26px 0;border-top:2px solid var(--paper-ink);display:grid;grid-template-columns:90px 1fr;gap:6px 14px}
+.steps li::before{counter-increment:s;content:counter(s);font:400 76px/.9 var(--display);color:var(--red);grid-row:span 2}
+.steps b{font:400 28px/1.05 var(--display);text-transform:uppercase}
+.steps p{color:#333;font-size:17px}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr);gap:28px}.steps li{display:block}.steps li::before{display:block;font-size:130px;margin-bottom:14px}}
+
+/* areas */
+.areas{display:grid;gap:34px}
+.areas h3{font:700 16px var(--label);letter-spacing:.16em;color:var(--red);margin-bottom:12px}
+.areas ul{list-style:none;padding:0;font:400 clamp(1.5rem,3vw,2.2rem)/1.25 var(--display);text-transform:uppercase}
+.areas li{border-bottom:1px solid var(--line);padding:6px 0}
+@media(min-width:900px){.areas{grid-template-columns:repeat(4,1fr);gap:28px}}
+
+/* faq */
+.faq{max-width:900px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:700 clamp(1.2rem,2.6vw,1.6rem)/1.2 var(--label);letter-spacing:.05em;text-transform:uppercase}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 34px/1 var(--display);color:var(--red);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:#cfcfcf;max-width:62ch}
+
+/* closing */
+.close{background:var(--red);color:#070B14;padding:80px 0;position:relative;overflow:hidden}
+.close h2{font-size:clamp(3.4rem,12vw,10rem)}
+.close p{font-size:20px;margin:22px 0 30px;max-width:46ch}
+.close .btn{background:#070B14;border-color:#070B14;color:#F3F5F8}
+.close .btn:hover{background:#F3F5F8;color:#070B14;border-color:#F3F5F8}
+.close .btn.ghost{background:transparent;border-color:#F3F5F8;color:#F3F5F8}
+.close .btn.ghost:hover{background:#070B14;color:#F3F5F8}
+
+footer{padding:56px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:16px}
+.f-g{display:grid;gap:30px}
+@media(min-width:900px){.f-g{grid-template-columns:1.2fr 1fr 1fr}}
+footer h4{font:700 15px var(--label);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:12px}
+footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:var(--red)}
+footer .small{margin-top:34px;font-size:14px}
+
+/* sticky mobile bar */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr 1fr;background:#000;border-top:1px solid var(--line)}
+.sticky a{padding:18px 0;text-align:center;font:700 17px var(--label);letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.sticky a:last-child{background:var(--red);color:#070B14}
+@media(min-width:960px){.sticky{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Auto Glow home"><img src="img/logo.jpg" alt="" width="64" height="64"><b>Auto <i>Glow</i></b></a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#areas">Areas</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <div class="hdr-r"><a class="tel" href="tel:+13462082790">(346) 208-2790</a><a class="btn" href="#contact">Book</a></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="hero-img" src="img/prewash-foam-sports-car.jpg" alt="Sports car covered in snow foam in a Houston driveway during a mobile wash" fetchpriority="high">
+  <i class="slash" aria-hidden="true"></i>
+  <div class="wrap hero-in">
+    <p class="label" style="margin-bottom:18px">Mobile carwash &amp; detail · Greater Houston</p>
+    <h1><span>We come</span><span>to you.</span></h1>
+    <p class="hero-sub">Hand washes and full details in your driveway, apartment lot or office parking. The van brings its own water and power.</p>
+    <div class="hero-cta">
+      <a class="btn" href="sms:+13462082790">Text to book</a>
+      <a class="btn ghost" href="tel:+13462082790">Call (346) 208-2790</a>
+    </div>
+    <div class="hero-meta"><span><span class="star">★★★★★</span> 4.8 on Google · 25 reviews</span><span>Open 7 days · 9 AM – 5 PM</span></div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Why Auto Glow">
+  <div class="wrap"><ul>
+    <li><em>01</em>Hand wash only. No brushes.</li>
+    <li><em>02</em>One price: car, SUV or truck</li>
+    <li><em>03</em>Own water and power</li>
+  </ul></div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-g">
+    <div>
+      <p class="label">About Auto Glow</p>
+      <h2 style="margin:16px 0 30px">Why Houston drivers choose <span>Auto Glow</span></h2>
+      <p>At Auto Glow, we believe professional car care should be as convenient as it is exceptional. We bring our fully equipped mobile detailing service directly to your home or office, eliminating the need for drop-offs or unnecessary waiting. With professional-grade products, attention to detail, and a commitment to quality workmanship, we make it easier to keep your vehicle looking its best. From routine hand washes and complete interior and exterior detailing to professional paint correction and ceramic coatings, Auto Glow delivers a higher standard of vehicle care throughout Greater Houston.</p>
+      <div class="stat"><div><b>4.8</b><span>Google rating</span></div><div><b>25</b><span>Google reviews</span></div><div><b>7</b><span>Days a week</span></div></div>
+    </div>
+    <figure class="ph"><img src="img/washed-sport-car-6-sm.jpg" alt="Green Lamborghini after a mobile wash and detail" loading="lazy"><figcaption>Detailed on site, Houston</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-h"><div><p class="label">Services and prices</p><h2>Built around <span>your drive.</span></h2></div><a class="btn ghost" href="#">All services</a></div>
+    <ul class="rows">
+      <li class="row"><a href="#"><span class="n">01</span><h3>Basic Wash</h3><img class="th" src="img/tire-cleaned-sm.jpg" alt=""><span class="p">$125<small>CAR · SUV · TRUCK</small></span><span class="d">Foam pre-wash, hand wash, hand dry, wheels, tire shine, windows, polymer sealant, light interior clean.</span></a></li>
+      <li class="row"><a href="#"><span class="n">02</span><h3>Full Detail</h3><img class="th" src="img/interior-seat-after-sm.jpg" alt=""><span class="p">$199<small>INSIDE + OUT</small></span><span class="d">Shampoo and steam interior, UV protectant, snow foam hand wash and body wax.</span></a></li>
+      <li class="row"><a href="#"><span class="n">03</span><h3>Paint Correction</h3><img class="th" src="img/paint-correction-sm.jpg" alt=""><span class="p q">Quote by photo</span><span class="d">Clay bar prep and machine polish for swirl marks and light scratches.</span></a></li>
+      <li class="row"><a href="#"><span class="n">04</span><h3>Ceramic Coating</h3><img class="th" src="img/washed-sport-car-teal-sm.jpg" alt=""><span class="p q">Quote by photo</span><span class="d">Paint prepped, then coated for a glossy finish that is easier to keep clean.</span></a></li>
+      <li class="row"><a href="#"><span class="n">05</span><h3>Headlight Restoration</h3><img class="th" src="img/washed-sport-car-6-sm.jpg" alt=""><span class="p q">Ask for a price</span><span class="d">Cloudy or yellowed lenses cleaned and polished.</span></a></li>
+      <li class="row"><a href="#"><span class="n">06</span><h3>Engine Bay Cleaning</h3><img class="th" src="img/engine-bay-after-sm.jpg" alt=""><span class="p q">Ask for a price</span><span class="d">Dirt and grime cleaned out of the engine bay.</span></a></li>
+    </ul>
+    <p class="note">Interior detailing, steam cleaning and waxing are part of the $199 Full Detail.</p>
+  </div>
+</section>
+
+<section class="sec ba-sec" id="work">
+  <div class="wrap">
+    <div class="sec-h"><div><p class="label">Recent work</p><h2>Drag to <span>compare.</span></h2></div></div>
+    <div class="ba-g">
+      <div class="ba"><h3>Wheels and tires</h3><div class="cmp"><img src="img/tire-cleaned-sm.jpg" alt="Wheel after cleaning and tire shine"><img class="a" src="img/tire-before-sm.jpg" alt="Wheel before cleaning, covered in brake dust"><span class="bar"></span><span class="tag b">After</span><span class="tag f">Before</span><input type="range" min="0" max="100" value="50" aria-label="Compare wheel before and after"></div></div>
+      <div class="ba"><h3>Seat shampoo</h3><div class="cmp"><img src="img/interior-seat-after-sm.jpg" alt="Seat after shampoo and steam"><img class="a" src="img/interior-seat-before-sm.jpg" alt="Stained seat before"><span class="bar"></span><span class="tag b">After</span><span class="tag f">Before</span><input type="range" min="0" max="100" value="50" aria-label="Compare seat before and after"></div></div>
+      <div class="ba"><h3>Engine bay</h3><div class="cmp"><img src="img/hood-after-sm.jpg" alt="Engine bay after cleaning"><img class="a" src="img/hood-before-sm.jpg" alt="Dusty engine bay before"><span class="bar"></span><span class="tag b">After</span><span class="tag f">Before</span><input type="range" min="0" max="100" value="50" aria-label="Compare engine bay before and after"></div></div>
+    </div>
+    <div class="gal" style="margin-top:36px">
+      <figure><img src="img/washed-sport-car-teal-sm.jpg" alt="Teal McLaren with fresh gloss" loading="lazy"></figure>
+      <figure><img src="img/washed-gwagon-sm.jpg" alt="Light blue Mercedes G-Class after a detail" loading="lazy"></figure>
+      <figure><img src="img/luxury-sedan-sm.jpg" alt="Black Rolls-Royce after a mobile detail" loading="lazy"></figure>
+      <figure><img src="img/washed-truck-2-sm.jpg" alt="Black Ford Raptor after a hand wash" loading="lazy"></figure>
+      <figure><img src="img/washed-sedan-6-sm.jpg" alt="Purple Nissan GT-R after a full detail" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec proc">
+  <div class="wrap">
+    <div class="sec-h"><div><p class="label">How it works</p><h2>Four steps. <span>Zero drop-off.</span></h2></div></div>
+    <ol class="steps">
+      <li><b>Book</b><p>Call, text or send a booking request with your car and ZIP.</p></li>
+      <li><b>We confirm</b><p>We confirm a time that works for you, at home or at work.</p></li>
+      <li><b>We arrive equipped</b><p>The van brings its own water and power. No hookups needed.</p></li>
+      <li><b>Done</b><p>You come back to a clean car.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="areas">
+  <div class="wrap">
+    <div class="sec-h"><div><p class="label">Service areas</p><h2>Across <span>greater Houston.</span></h2></div><a class="btn ghost" href="sms:+13462082790">Text your ZIP</a></div>
+    <div class="areas">
+      <div><h3>Northwest</h3><ul><li>Garden Oaks &amp; Oak Forest</li><li>Houston Heights</li><li>Spring Branch</li><li>Jersey Village</li><li>Memorial Villages</li><li>Rice Military</li><li>Energy Corridor</li></ul></div>
+      <div><h3>Inside the Loop &amp; southwest</h3><ul><li>River Oaks &amp; Upper Kirby</li><li>West University &amp; Bellaire</li><li>Galleria</li><li>Montrose</li><li>Meyerland</li><li>Midtown</li><li>Downtown</li></ul></div>
+      <div><h3>North &amp; northwest</h3><ul><li>Cypress</li><li>Tomball</li><li>Spring</li><li>Klein</li><li>The Woodlands</li><li>Magnolia</li><li>Pinehurst</li><li>Porter</li></ul></div>
+      <div><h3>Fort Bend &amp; Katy</h3><ul><li>Sugar Land</li><li>Katy</li><li>Richmond</li><li>Rosenberg</li><li>Cinco Ranch</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h"><div><p class="label">FAQ</p><h2>Quick <span>answers.</span></h2></div></div>
+    <div class="faq">
+      <details open><summary>How much does mobile car detailing cost in Houston?</summary><p>The Basic Wash is $125 and the Full Detail is $199. It's one price for cars, SUVs and trucks. Paint correction and ceramic coating are quoted from a couple of photos.</p></details>
+      <details><summary>Do you need water or power at my place?</summary><p>No. The van comes fully equipped with its own water and power, so no hookups are needed.</p></details>
+      <details><summary>Can you clean my car at work?</summary><p>Yes. We come to homes and workplaces. Tell us the address and where the car is parked when you book, and let us know if the property has rules about washing.</p></details>
+      <details><summary>What days are you open?</summary><p>Open 7 days, 9 AM to 5 PM.</p></details>
+      <details><summary>How do I book?</summary><p>Call or text (346) 208-2790, or send a booking request online. Your time is confirmed once we accept it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="contact">
+  <div class="wrap">
+    <h2>Ready for a<br>clean car?</h2>
+    <p>Open 7 days, 9 AM to 5 PM. Call, text or send a booking request, and we'll come to you.</p>
+    <div class="hero-cta"><a class="btn" href="sms:+13462082790">Text to book</a><a class="btn ghost" href="tel:+13462082790">Call (346) 208-2790</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-g">
+      <div><h4>Auto Glow Mobile Carwash &amp; Detail</h4><p>Mobile car wash and detailing across greater Houston.</p><p style="margin-top:10px">(346) 208-2790<br>autoglowmobilewash@gmail.com<br>Open 7 days, 9 AM to 5 PM</p></div>
+      <div><h4>Services</h4><a href="#">Basic Wash</a><a href="#">Full Detail</a><a href="#">Paint Correction</a><a href="#">Ceramic Coating</a><a href="#">Pricing</a></div>
+      <div><h4>Company</h4><a href="#">Our work</a><a href="#">Service areas</a><a href="#">FAQ</a><a href="#">About</a><a href="#">Privacy</a></div>
+    </div>
+    <p class="small">© 2026 Auto Glow Mobile Carwash &amp; Detail</p>
+  </div>
+</footer>
+
+<nav class="sticky" aria-label="Quick contact"><a href="tel:+13462082790">Call</a><a href="sms:+13462082790">Text</a><a href="#contact">Book</a></nav>
+
+<script>
+document.querySelectorAll('.cmp').forEach(function(c){
+  var i=c.querySelector('input');
+  i.addEventListener('input',function(){c.style.setProperty('--x',i.value+'%')});
+});
+var hi=document.querySelector('.hero-img'),hero=document.querySelector('.hero');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  addEventListener('scroll',function(){var y=scrollY;if(y<hero.offsetHeight)hi.style.transform='translateY('+(y*.18)+'px)'},{passive:true});
+}
+</script>
+</body>
+</html>
