@@ -108,7 +108,7 @@ export default function CarShowcase() {
         st.dataset.step = p < 0.34 ? "0" : p < 0.68 ? "1" : "2";
         if (meter.current) meter.current.textContent = String(Math.round((left / N) * 100));
       };
-      const size = () => { const W = st.clientWidth, H = st.clientHeight; r.setSize(W, H, false); cam.aspect = W / H; cam.position.set(0, 1.55, W / H < 0.9 ? 11 : W / H < 1.4 ? 9 : 7.8); cam.lookAt(0, 0.5, 0); cam.updateProjectionMatrix(); car.position.x = W / H > 1.4 ? 1.1 : 0; last = -1; };
+      const size = () => { const W = st.clientWidth, H = st.clientHeight; r.setSize(W, H, false); cam.aspect = W / H; cam.position.set(0, 1.55, W / H < 0.9 ? 13 : W / H < 1.4 ? 9 : 7.8); cam.lookAt(0, W / H < 0.9 ? 1.7 : 0.5, 0); cam.updateProjectionMatrix(); car.position.x = W / H > 1.4 ? 1.1 : 0; last = -1; };
       new ResizeObserver(size).observe(st); size();
       st.dataset.ready = "1";
 
