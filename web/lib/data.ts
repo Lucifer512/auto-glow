@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Auto Glow Mobile Carwash & Detail",
   phone: "(346) 208-2790", tel: "+13462082790", email: "autoglowmobilewash@gmail.com",
-  hours: "Open 7 days, 9 AM to 5 PM", rating: "4.8", reviews: 25,
+  hours: "Open 7 days, 9 AM to 5 PM", rating: "4.8", reviews: 27,
   domain: "https://www.autoglowmobilecarwashdetail.com",
 };
 
