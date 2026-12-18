@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { SITE, img } from "@/lib/data";
 
-const NAV = [["Services", "/services/"], ["Pricing", "/pricing/"], ["Areas", "/service-areas/"], ["Gallery", "/our-work/"], ["FAQ", "/faq/"], ["About", "/about/"], ["Contact", "/contact/"]];
+const NAV = [["Services", "/services/"], ["Pricing", "/pricing/"], ["Gallery", "/our-work/"], ["FAQ", "/faq/"], ["About", "/about/"], ["Contact", "/contact/"]];
 
 export default function Header() {
   const [open, setOpen] = useState(false);

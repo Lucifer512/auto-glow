@@ -5,7 +5,7 @@ import CarShowcase from "@/components/CarShowcase";
 import Faq from "@/components/Faq";
 import ServiceRows from "@/components/ServiceRows";
 import { Compares, Gallery } from "@/components/BeforeAfter";
-import { AREA_GROUPS, AREA_PAGES, FAQ, STEPS, WHY, SITE, img } from "@/lib/data";
+import { FAQ, STEPS, WHY, SITE, img } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -45,10 +45,8 @@ export default function Home() {
       </div></section>
 
       <section className="sec" id="areas"><div className="wrap">
-        <div className="sec-h"><div><p className="label">Service areas</p><h2>Across <span>greater Houston.</span></h2></div><a className="btn ghost" href={`sms:${SITE.tel}`}>Text your ZIP</a></div>
-        <div className="areas">{AREA_GROUPS.map(g => (
-          <div key={g.title}><h3>{g.title}</h3><ul>{g.items.map(n => <li key={n}>{AREA_PAGES[n] ? <Link href={`/${AREA_PAGES[n]}/`}>{n}</Link> : n}</li>)}</ul></div>
-        ))}</div>
+        <div className="sec-h"><div><p className="label">Service areas</p><h2>Across <span>Greater Houston.</span></h2></div><a className="btn ghost" href={`sms:${SITE.tel}`}>Text your ZIP</a></div>
+        <p className="lead">Your driveway, your office lot or your apartment community. We bring the water and power, anywhere in Greater Houston.</p>
       </div></section>
 
       <section className="sec" id="faq" style={{ paddingTop: 0 }}><div className="wrap">

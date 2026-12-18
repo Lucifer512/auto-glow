@@ -67,6 +67,7 @@ export default function PageBody({ slug, blocks }: { slug: string; blocks: B[] }
       )}
       {slug === "pricing" && (
         <section className="sec"><div className="wrap">
+          <h2 className="h2s">Straightforward pricing</h2>
           <ServiceRows />
           <p className="note">One price for cars, SUVs and trucks. The van brings its own water and power. Paint correction and ceramic coating are quoted from a couple of daylight photos: <a href={`sms:${SITE.tel}`}>text them to {SITE.phone}</a>.</p>
         </div></section>
