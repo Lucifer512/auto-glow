@@ -5,6 +5,7 @@ import CarShowcase from "@/components/CarShowcase";
 import Faq from "@/components/Faq";
 import ServiceRows from "@/components/ServiceRows";
 import { Compares, Gallery } from "@/components/BeforeAfter";
+import Reviews from "@/components/Reviews";
 import { FAQ, STEPS, WHY, SITE, img } from "@/lib/data";
 
 export default function Home() {
@@ -48,6 +49,8 @@ export default function Home() {
         <div className="sec-h"><div><p className="label">Service areas</p><h2>Across <span>Greater Houston.</span></h2></div><a className="btn ghost" href={`sms:${SITE.tel}`}>Text your ZIP</a></div>
         <p className="lead">Your driveway, your office lot or your apartment community. We bring the water and power, anywhere in Greater Houston.</p>
       </div></section>
+
+      <Reviews />
 
       <section className="sec" id="faq" style={{ paddingTop: 0 }}><div className="wrap">
         <div className="sec-h"><div><p className="label">FAQ</p><h2>Quick <span>answers.</span></h2></div></div>
