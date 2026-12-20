@@ -1,3 +1,4 @@
+import { Rating, Count } from "@/components/Stat";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import pages from "@/data/pages.json";
@@ -39,7 +40,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <h1>{h1}</h1>
           {intro[0] && <p className="lead">{intro[0][1]}</p>}
           <div className="hero-cta"><a className="btn" href={`sms:${SITE.tel}`}>Text to book</a><a className="btn ghost" href={`tel:${SITE.tel}`}>Call {SITE.phone}</a></div>
-          <p className="hero-meta"><span><span className="star">★★★★★</span> {SITE.rating} stars from {SITE.reviews} Google reviews</span></p>
+          <p className="hero-meta"><span><span className="star">★★★★★</span> <Rating /> stars from <Count /> Google reviews</span></p>
         </div>
       </section>
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}

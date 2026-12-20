@@ -5,6 +5,7 @@ import CarShowcase from "@/components/CarShowcase";
 import Faq from "@/components/Faq";
 import ServiceRows from "@/components/ServiceRows";
 import { Compares, Gallery } from "@/components/BeforeAfter";
+import { Rating, Count } from "@/components/Stat";
 import Reviews from "@/components/Reviews";
 import { FAQ, STEPS, WHY, SITE, img } from "@/lib/data";
 
@@ -21,7 +22,7 @@ export default function Home() {
           <p className="label">About Auto Glow</p>
           <h2 style={{ margin: "16px 0 30px" }}>Why Houston drivers choose <span>Auto Glow</span></h2>
           <p>{WHY}</p>
-          <div className="stat"><div><b>{SITE.rating}</b><span>Google rating</span></div><div><b>{SITE.reviews}</b><span>Google reviews</span></div><div><b>7</b><span>Days a week</span></div></div>
+          <div className="stat"><div><b><Rating /></b><span>Google rating</span></div><div><b><Count /></b><span>Google reviews</span></div><div><b>7</b><span>Days a week</span></div></div>
         </div>
         <figure className="ph"><img src={img("washed-sport-car-6-sm.jpg")} alt="Green Lamborghini after a mobile wash and detail" loading="lazy" /><figcaption>Detailed on site, Houston</figcaption></figure>
       </div></section>

@@ -1,3 +1,4 @@
+import { Rating, Count } from "./Stat";
 import Link from "next/link";
 import { AREA_PAGES, AREA_SLUGS, SERVICES, INCLUDED, PAIRS, SITE } from "@/lib/data";
 import Faq from "./Faq";
@@ -46,6 +47,7 @@ function Blocks({ blocks, slug }: { blocks: B[]; slug: string }) {
     else if (/^(Part of|Quote by|Ask for)/.test(x)) out.push(<p key={i} className="qprice">{x}</p>);
     else if (x.includes(" · ") && /All areas/.test(x)) out.push(<Inline key={i} text={x} />);
     else if (/^Send these in one text|^How booking works/.test(x)) { /* replaced by the form */ }
+    else if (x === "{{reviews}}") out.push(<p key={i}><Rating /> stars from <Count /> reviews on Google.</p>);
     else out.push(<p key={i}>{x}</p>);
     i++;
   }

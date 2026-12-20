@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { SITE, img } from "@/lib/data";
+import { Rating, Count } from "./Stat";
 
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const win = (p: number, a: number, b: number) => clamp((p - a) / (b - a));
@@ -52,12 +53,12 @@ export default function Hero() {
             <span className="h-b">to you.</span>
           </h1>
           <div className="hero-fade">
-            <p className="hero-sub">Hand washes and full details in your driveway, apartment lot or office parking. The van brings its own water and power.</p>
+            <p className="hero-sub">Premium mobile car washing and detailing, delivered to your home or office throughout Greater Houston. Our fully equipped mobile unit is self-sufficient, bringing its own water and power for a seamless, convenient experience wherever you are.</p>
             <div className="hero-cta">
               <a className="btn" href={`sms:${SITE.tel}`}>Text to book</a>
               <a className="btn ghost" href={`tel:${SITE.tel}`}>Call {SITE.phone}</a>
             </div>
-            <div className="hero-meta"><span><span className="star">★★★★★</span> {SITE.rating} on Google · {SITE.reviews} reviews</span><span>{SITE.hours.replace("Open 7 days, ", "Open 7 days · ")}</span></div>
+            <div className="hero-meta"><span><span className="star">★★★★★</span> <Rating /> on Google · <Count /> reviews</span><span>{SITE.hours.replace("Open 7 days, ", "Open 7 days · ")}</span></div>
           </div>
         </div>
 

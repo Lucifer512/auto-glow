@@ -1,16 +1,14 @@
 "use client";
 import { useEffect, useState } from "react";
 
-type R = { author: { name: string; avatarUrl: string | null }; text: string; rating: { value: number }; publishedAt: string };
-type W = { reviews: R[]; gbpLocationSummary: { rating: number; reviewsCount: number; writeAReviewUri: string } };
+import { loadWidget, type Widget as W } from "@/lib/reviews";
 
-// Free Featurable API: widget ID is public. Nothing renders until the ID is set and reviews load.
 export default function Reviews() {
   const id = process.env.NEXT_PUBLIC_FEATURABLE_ID;
   const [w, setW] = useState<W | null>(null);
   useEffect(() => {
     if (!id) return;
-    fetch(`https://api.featurable.com/v2/widgets/${id}`).then(r => r.json()).then(d => d.success && setW(d.widget)).catch(() => {});
+    loadWidget().then(setW);
   }, [id]);
   const list = w?.reviews.filter(r => r.text && r.rating.value >= 4) ?? [];
   if (!w || !list.length) return null;
